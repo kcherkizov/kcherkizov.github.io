@@ -1,0 +1,33 @@
+import os, json, datetime, time
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.parse import urlencode
+
+key = os.environ.get("KINOPOISK_API_KEY")
+if not key:
+    raise SystemExit("Missing KINOPOISK_API_KEY")
+path = Path("catalog.json")
+old = json.loads(path.read_text(encoding="utf-8"))
+items = {str(x["id"]): x for x in old["items"]}
+today = datetime.date.today()
+# Separate year bands to work within endpoint pagination limits.
+bands = [(1900, 1999), (2000, 2009), (2010, 2019), (2020, today.year)]
+for kind in ("FILM", "TV_SERIES"):
+    for start, end in bands:
+        for page in range(1, 14):
+            query = urlencode(dict(type=kind, order="NUM_VOTE", yearFrom=start, yearTo=end, page=page))
+            req = Request("https://kinopoiskapiunofficial.tech/api/v2.2/films?" + query, headers={"X-API-KEY": key, "Accept": "application/json"})
+            with urlopen(req, timeout=30) as response:
+                data = json.load(response)
+            for x in data.get("items", []):
+                title = x.get("nameRu") or x.get("nameOriginal") or x.get("nameEn")
+                if not title or not x.get("kinopoiskId"):
+                    continue
+                id = x["kinopoiskId"]
+                items[str(id)] = dict(id=id, title=title, type="movie" if kind=="FILM" else "tv", year=x.get("year"), genre=(x.get("genres") or [{}])[0].get("genre", "Другое"), rating=x.get("ratingKinopoisk"), poster=x.get("posterUrlPreview") or x.get("posterUrl") or "")
+            if page >= data.get("totalPages", 1):
+                break
+            time.sleep(0.2)
+old.update(items=list(items.values()), updated=datetime.datetime.now(datetime.timezone.utc).isoformat())
+path.write_text(json.dumps(old, ensure_ascii=False, indent=2), encoding="utf-8")
+print("Catalog entries:", len(items))
