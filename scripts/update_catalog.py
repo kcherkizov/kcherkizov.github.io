@@ -41,6 +41,27 @@ for x in pending[:20]:
         x["detailsChecked"] = True
     except Exception:
         break
+# Fetch cast and video references in bounded batches.
+def fetch_json(endpoint):
+    req = Request("https://kinopoiskapiunofficial.tech" + endpoint, headers={"X-API-KEY": key, "Accept": "application/json"})
+    with urlopen(req, timeout=20) as response:
+        return json.load(response)
+
+for x in [v for v in items.values() if not v.get("castChecked")][:10]:
+    try:
+        staff = fetch_json("/api/v1/staff?filmId=" + str(x["id"]))
+        x["cast"] = [p.get("nameRu") or p.get("nameEn") for p in staff if p.get("professionKey") == "ACTOR" and (p.get("nameRu") or p.get("nameEn"))][:12]
+        x["directors"] = [p.get("nameRu") or p.get("nameEn") for p in staff if p.get("professionKey") == "DIRECTOR" and (p.get("nameRu") or p.get("nameEn"))][:5]
+        x["castChecked"] = True
+    except Exception:
+        break
+for x in [v for v in items.values() if not v.get("videosChecked")][:10]:
+    try:
+        videos = fetch_json("/api/v2.2/films/" + str(x["id"]) + "/videos")
+        x["videos"] = [{"name": v.get("name") or "Видео", "url": v["url"]} for v in videos.get("items", []) if v.get("site") == "YOUTUBE" and v.get("url")][:5]
+        x["videosChecked"] = True
+    except Exception:
+        break
 old.update(items=list(items.values()), updated=datetime.datetime.now(datetime.timezone.utc).isoformat())
 path.write_text(json.dumps(old, ensure_ascii=False, indent=2), encoding="utf-8")
 print("Catalog entries:", len(items))
