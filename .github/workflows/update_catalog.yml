@@ -1,0 +1,27 @@
+name: CINEVO Catalog Sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: cinevo-catalog
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_catalog.py
+        env:
+          KINOPOISK_API_KEY: ${{ secrets.KINOPOISK_API_KEY }}
+      - run: |
+          git config user.name "CINEVO Catalog"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh CINEVO catalog"
+            git pull --rebase
+            git push
+          fi
