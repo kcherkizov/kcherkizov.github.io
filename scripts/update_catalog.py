@@ -24,10 +24,23 @@ for kind in ("FILM", "TV_SERIES"):
                 if not title or not x.get("kinopoiskId"):
                     continue
                 id = x["kinopoiskId"]
-                items[str(id)] = dict(id=id, title=title, type="movie" if kind=="FILM" else "tv", year=x.get("year"), genre=(x.get("genres") or [{}])[0].get("genre", "Другое"), rating=x.get("ratingKinopoisk"), poster=x.get("posterUrlPreview") or x.get("posterUrl") or "")
+                items[str(id)] = {**items.get(str(id), {}), **dict(id=id, title=title, type="movie" if kind=="FILM" else "tv", year=x.get("year"), genre=(x.get("genres") or [{}])[0].get("genre", "Другое"), rating=x.get("ratingKinopoisk"), poster=x.get("posterUrlPreview") or x.get("posterUrl") or "")}
             if page >= data.get("totalPages", 1):
                 break
             time.sleep(0.2)
+# Enrich a small rotating batch to limit API consumption.
+pending = [x for x in items.values() if not x.get("detailsChecked")]
+for x in pending[:20]:
+    try:
+        req = Request("https://kinopoiskapiunofficial.tech/api/v2.2/films/" + str(x["id"]), headers={"X-API-KEY": key, "Accept": "application/json"})
+        with urlopen(req, timeout=20) as response:
+            detail = json.load(response)
+        x["description"] = detail.get("description") or detail.get("shortDescription") or ""
+        x["duration"] = detail.get("filmLength")
+        x["countries"] = [c.get("country") for c in detail.get("countries", []) if c.get("country")]
+        x["detailsChecked"] = True
+    except Exception:
+        break
 old.update(items=list(items.values()), updated=datetime.datetime.now(datetime.timezone.utc).isoformat())
 path.write_text(json.dumps(old, ensure_ascii=False, indent=2), encoding="utf-8")
 print("Catalog entries:", len(items))
