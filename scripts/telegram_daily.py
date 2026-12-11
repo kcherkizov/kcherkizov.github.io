@@ -13,9 +13,23 @@ films = [
 token = os.environ.get("TELEGRAM_BOT_TOKEN")
 if not token:
     raise SystemExit("Configure TELEGRAM_BOT_TOKEN in repository Actions secrets.")
-name, description, slug = films[datetime.datetime.now(datetime.timezone.utc).date().toordinal() % len(films)]
-url = f"https://cinevo-891.pages.dev/films/{slug}.html?utm_source=telegram&utm_medium=social&utm_campaign=daily"
-payload = json.dumps({"chat_id": "@cinevo_online", "text": f"🍿 ФИЛЬМ ДНЯ | CINEVO\n\n🎬 {name}\n{description}\n\nСмотреть бесплатно:\n{url}\n\nПриятного просмотра! 💜"}).encode()
+day = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3))).date()
+base = "https://cinevo-891.pages.dev"
+def link(slug):
+    return f"{base}/films/{slug}.html?utm_source=telegram&utm_medium=social&utm_campaign=daily"
+def button(title, url):
+    return [{"text": title, "url": url}]
+if day.weekday() in (2, 5):
+    picks = [films[i] for i in ((0, 4) if day.weekday() == 5 else (1, 2, 3))]
+    heading = "🍿 КИНО НА ВЫХОДНЫЕ" if day.weekday() == 5 else "✨ МИРЫ ФАНТАСТИКИ"
+    message = heading + " | CINEVO\n\n" + "\n\n".join(f"🎬 {n}\n{d}" for n, d, _ in picks)
+    keyboard = [button(n, link(s)) for n, _, s in picks]
+else:
+    name, description, slug = films[day.toordinal() % len(films)]
+    message = f"🍿 ФИЛЬМ ДНЯ | CINEVO\n\n🎬 {name}\n{description}\n\nБесплатное открытое кино. Приятного просмотра! 💜"
+    keyboard = [button("▶ Смотреть фильм", link(slug))]
+keyboard.append(button("🍿 Весь кинотеатр", base + "/?utm_source=telegram&utm_medium=social&utm_campaign=daily"))
+payload = json.dumps({"chat_id": "@cinevo_online", "text": message, "reply_markup": {"inline_keyboard": keyboard}}).encode()
 request = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=payload, headers={"Content-Type": "application/json"})
 try:
     with urllib.request.urlopen(request, timeout=30) as response:
