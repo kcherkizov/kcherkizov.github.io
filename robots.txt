@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /studio.html
+Disallow: /studio
+Sitemap: https://cinevo-891.pages.dev/sitemap.xml
