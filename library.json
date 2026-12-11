@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Big Buck Bunny",
+    "year": "2008",
+    "genre": "Анимация",
+    "image": "https://peach.blender.org/wp-content/uploads/title_anouncement.jpg",
+    "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "credit": "Blender Foundation · CC BY 3.0",
+    "source": "https://peach.blender.org/"
+  },
+  {
+    "name": "Sintel",
+    "year": "2010",
+    "genre": "Фэнтези",
+    "image": "",
+    "url": "https://download.blender.org/durian/movies/Sintel.2010.720p.mp4",
+    "credit": "Blender Foundation · CC BY 3.0",
+    "source": "https://durian.blender.org/"
+  },
+  {
+    "name": "Tears of Steel",
+    "year": "2012",
+    "genre": "Фантастика",
+    "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "credit": "Blender Foundation · CC BY 3.0",
+    "source": "https://mango.blender.org/"
+  },
+  {
+    "name": "Elephants Dream",
+    "year": "2006",
+    "genre": "Фантастика",
+    "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "credit": "Blender Foundation · CC BY 2.5",
+    "source": "https://orange.blender.org/",
+    "license": "https://creativecommons.org/licenses/by/2.5/",
+    "licenseName": "CC BY 2.5"
+  }
+]
