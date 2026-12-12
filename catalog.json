@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:02:11.368208+00:00",
+  "updated": "2026-12-12T04:44:32.414836+00:00",
   "items": [
     {
       "id": 535341,
@@ -732,7 +732,30 @@
       "countries": [
         "СССР"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Александр Михайлов",
+        "Нина Дорошина",
+        "Людмила Гурченко",
+        "Сергей Юрский",
+        "Наталья Тенякова",
+        "Янина Лисовская",
+        "Игорь Лях",
+        "Лада Сизоненко",
+        "Владимир Меньшов",
+        "Константин Михайлов"
+      ],
+      "directors": [
+        "Владимир Меньшов"
+      ],
+      "castChecked": true,
+      "videos": [
+        {
+          "name": "Фрагмент",
+          "url": "https://www.youtube.com/v/oAMGAlsGnps"
+        }
+      ],
+      "videosChecked": true
     },
     {
       "id": 4476147,
@@ -747,7 +770,28 @@
       "countries": [
         "Россия"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Александр Петров",
+        "Алексей Гуськов",
+        "Виктор Добронравов",
+        "Сергей Гармаш",
+        "Диана Пожарская",
+        "Антон Риваль",
+        "Александр Ратников",
+        "Сергей Кемпо",
+        "Антон Богданов",
+        "Олег Гаас",
+        "Даниил Попов",
+        "Владислав Хитрик"
+      ],
+      "directors": [
+        "Николай Лебедев",
+        "Алексей Сидоров"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 258687,
@@ -764,7 +808,27 @@
         "Великобритания",
         "Канада"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Мэттью Макконахи",
+        "Энн Хэтэуэй",
+        "Джессика Честейн",
+        "Маккензи Фой",
+        "Майкл Кейн",
+        "Дэвид Джеси",
+        "Уэс Бентли",
+        "Кейси Аффлек",
+        "Джон Литгоу",
+        "Мэтт Дэймон",
+        "Тофер Грейс",
+        "Эллен Бёрстин"
+      ],
+      "directors": [
+        "Кристофер Нолан"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 1183582,
@@ -779,7 +843,27 @@
       "countries": [
         "Россия"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Милош Бикович",
+        "Александра Бортич",
+        "Александр Самойленко",
+        "Иван Охлобыстин",
+        "Мария Миронова",
+        "Олег Комаров",
+        "Ольга Дибцева",
+        "Кирилл Нагиев",
+        "Сергей Соцердотский",
+        "Софья Зайка",
+        "Михаил Бабичев",
+        "Сергей Аброскин"
+      ],
+      "directors": [
+        "Клим Шипенко"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 4626783,
@@ -795,7 +879,27 @@
         "США",
         "Великобритания"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Джейсон Стэйтем",
+        "Эмми Рейвер-Лэмпман",
+        "Бобби Надери",
+        "Джош Хатчерсон",
+        "Джереми Айронс",
+        "Дэвид Уиттс",
+        "Amber Sienna",
+        "Михаэль Эпп",
+        "Тейлор Джеймс",
+        "Филишия Рашад",
+        "Джемма Редгрейв",
+        "Минни Драйвер"
+      ],
+      "directors": [
+        "Дэвид Эйр"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 689,
@@ -811,7 +915,27 @@
         "США",
         "Великобритания"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Дэниэл Рэдклифф",
+        "Руперт Гринт",
+        "Эмма Уотсон",
+        "Ричард Харрис",
+        "Алан Рикман",
+        "Мэгги Смит",
+        "Робби Колтрейн",
+        "Том Фелтон",
+        "Мэттью Льюис",
+        "Иэн Харт",
+        "Дэвид Брэдли",
+        "Шон Биггерстаф"
+      ],
+      "directors": [
+        "Крис Коламбус"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 326,
@@ -826,7 +950,27 @@
       "countries": [
         "США"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Тим Роббинс",
+        "Морган Фриман",
+        "Боб Гантон",
+        "Уильям Сэдлер",
+        "Клэнси Браун",
+        "Гил Беллоуз",
+        "Марк Ролстон",
+        "Джеймс Уитмор",
+        "Джеффри ДеМанн",
+        "Ларри Бранденбург",
+        "Нил Джунтоли",
+        "Брайан Либби"
+      ],
+      "directors": [
+        "Фрэнк Дарабонт"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 447301,
@@ -842,7 +986,27 @@
         "США",
         "Великобритания"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Леонардо ДиКаприо",
+        "Джозеф Гордон-Левитт",
+        "Эллиот Пейдж",
+        "Том Харди",
+        "Кэн Ватанабэ",
+        "Дилип Рао",
+        "Киллиан Мерфи",
+        "Том Беренджер",
+        "Марион Котийяр",
+        "Пит Постлетуэйт",
+        "Майкл Кейн",
+        "Лукас Хаас"
+      ],
+      "directors": [
+        "Кристофер Нолан"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 775276,
@@ -857,7 +1021,29 @@
       "countries": [
         "США"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Джиннифер Гудвин",
+        "Джейсон Бейтман",
+        "Идрис Эльба",
+        "Дженни Слейт",
+        "Нейт Торренс",
+        "Бонни Хант",
+        "Дон Лейк",
+        "Томми Чонг",
+        "Дж.К. Симмонс",
+        "Октавия Спенсер",
+        "Алан Тьюдик",
+        "Шакира"
+      ],
+      "directors": [
+        "Байрон Ховард",
+        "Рич Мур",
+        "Джаред Буш"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 435,
@@ -872,7 +1058,27 @@
       "countries": [
         "США"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Том Хэнкс",
+        "Дэвид Морс",
+        "Бонни Хант",
+        "Майкл Кларк Дункан",
+        "Джеймс Кромуэлл",
+        "Майкл Джитер",
+        "Грэм Грин",
+        "Даг Хатчисон",
+        "Сэм Рокуэлл",
+        "Барри Пеппер",
+        "Джеффри ДеМанн",
+        "Патриша Кларксон"
+      ],
+      "directors": [
+        "Фрэнк Дарабонт"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 4860213,
@@ -1338,7 +1544,13 @@
       "year": 2019,
       "genre": "драма",
       "rating": 8.0,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/843650.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/843650.jpg",
+      "description": "Оставшиеся в живых члены команды Мстителей и их союзники должны разработать новый план, который поможет противостоять разрушительным действиям могущественного титана Таноса. После наиболее масштабной и трагической битвы в истории они не могут допустить ошибку.",
+      "duration": 181,
+      "countries": [
+        "США"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 324,
@@ -1347,7 +1559,14 @@
       "year": 2002,
       "genre": "криминал",
       "rating": 8.5,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/324.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/324.jpg",
+      "description": "Фрэнк Эбегнейл успел поработать врачом, адвокатом и пилотом на пассажирской авиалинии – и все это до достижения полного совершеннолетия в 21 год. Мастер в обмане и жульничестве, он также обладал искусством подделки документов, что в конечном счете принесло ему миллионы долларов, которые он получил по фальшивым чекам.\n\nАгент ФБР Карл Хэнрэтти отдал бы все, чтобы схватить Фрэнка и привлечь к ответственности за свои деяния, но Фрэнк всегда опережает его на шаг, заставляя продолжать погоню.",
+      "duration": 141,
+      "countries": [
+        "США",
+        "Канада"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 4414587,
@@ -1356,7 +1575,15 @@
       "year": 2024,
       "genre": "боевик",
       "rating": 7.3,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4414587.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4414587.jpg",
+      "description": "1942 год, Великобритания. Они — лучшие из лучших. Отпетые авантюристы и первоклассные спецы, привыкшие действовать в одиночку. Но когда на кону стоит судьба всего мира, им приходится объединиться в сверхсекретное боевое подразделение и отправиться на выполнение дерзкой миссии против нацистов. Теперь их дело — война, и вести они её будут совершенно не по-джентльменски.",
+      "duration": 119,
+      "countries": [
+        "США",
+        "Великобритания",
+        "Турция"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 409424,
@@ -1365,7 +1592,15 @@
       "year": 2021,
       "genre": "драма",
       "rating": 7.7,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/409424.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/409424.jpg",
+      "description": "Наследник знаменитого дома Атрейдесов Пол отправляется вместе с семьей на одну из самых опасных планет во Вселенной — Арракис. Здесь нет ничего, кроме песка, палящего солнца, гигантских чудовищ и основной причины межгалактических конфликтов — невероятно ценного ресурса, который называется меланж. В результате захвата власти Пол вынужден бежать и скрываться, и это становится началом его эпического путешествия. Враждебный мир Арракиса приготовил для него множество тяжелых испытаний, но только тот, кто готов взглянуть в глаза своему страху, достоин стать избранным.",
+      "duration": 155,
+      "countries": [
+        "США",
+        "Канада",
+        "Венгрия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 43869,
@@ -1374,7 +1609,13 @@
       "year": 1977,
       "genre": "драма",
       "rating": 8.3,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/43869.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/43869.jpg",
+      "description": "Анатолий Ефремович Новосельцев, рядовой служащий одного статистического управления — человек робкий и застенчивый. Ему хотелось бы получить вакантное место зав. отделом, но он не знает как подступиться к этому делу. Старый приятель Самохвалов советует ему приударить за Людмилой Прокофьевной Калугиной — сухарем в юбке и директором заведения.",
+      "duration": 159,
+      "countries": [
+        "СССР"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 976642,
@@ -1383,7 +1624,13 @@
       "year": 2017,
       "genre": "приключения",
       "rating": 7.2,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/976642.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/976642.jpg",
+      "description": "Победитель 5-го сезона «Битвы магов» белый маг Святозар, а на самом деле — обычный парень Иван, привычно пудрит мозги телезрителям и доверчивым клиентам, готовым поверить во что угодно. Однажды, спасаясь бегством от крепких охранников мужа очередной одураченной им домохозяйки, парень внезапно переносится из Москвы в сказочную страну Белогорье. А встреченный там старец объявляет Ивану, что тот — сын Ильи Муромца, и только он может их спасти. Так наш «белый маг» оказывается в эпицентре противостояния волшебных сил добра и зла, вот только сам парень уверен, что он тут совершенно ни при чём, и всё это — какая-то нелепая ошибка.",
+      "duration": 114,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 276598,
@@ -1392,7 +1639,13 @@
       "year": 2011,
       "genre": "триллер",
       "rating": 7.2,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/276598.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/276598.jpg",
+      "description": "Великолепный водитель – при свете дня он выполняет каскадерские трюки на съёмочных площадках Голливуда, а по ночам ведет рискованную игру. Но один опасный контракт – и за его жизнь назначена награда. Теперь, чтобы остаться в живых и спасти свою очаровательную соседку, он должен делать то, что умеет лучше всего – виртуозно уходить от погони.",
+      "duration": 100,
+      "countries": [
+        "США"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 586397,
@@ -1401,7 +1654,13 @@
       "year": 2012,
       "genre": "драма",
       "rating": 8.3,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/586397.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/586397.jpg",
+      "description": "Шульц — эксцентричный охотник за головами, который выслеживает и отстреливает самых опасных преступников. Он освобождает раба по имени Джанго, поскольку тот может помочь ему в поисках трёх бандитов. Джанго знает этих парней в лицо, ведь у него с ними свои счёты.",
+      "duration": 165,
+      "countries": [
+        "США"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 5129252,
@@ -1410,7 +1669,13 @@
       "year": 2023,
       "genre": "комедия",
       "rating": 6.7,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5129252.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5129252.jpg",
+      "description": "Отставному генералу Хадякову стукнуло 60 лет, и он решает отпраздновать юбилей не на Патриках, а в настоящей русской деревне — с полным погружением, праздничной трапезой, баней, рыбалкой и деревенским спа. Приглашены все любимые герои, но праздник идёт не по плану. Жители Патриков умудряются настроить против себя местных жителей, переругаться между собой и остаться без пропитания.",
+      "duration": 86,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 89514,
@@ -1419,7 +1684,13 @@
       "year": 2007,
       "genre": "драма",
       "rating": 8.1,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/89514.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/89514.jpg",
+      "description": "Крыс Реми обладает уникальным вкусом. Он готов рисковать собственной жизнью, чтобы посмотреть любимое кулинарное шоу и раздобыть какую-нибудь приправку или просто свежий продукт. Реми живет со своими сородичами, которые его не понимают и не принимают его увлечения кулинарией. Когда Реми случайно попадает на кухню шикарного ресторана, он решает воспользоваться выпавшим ему шансом и проверить свои навыки. \n\nНа эту же кухню попадает и юный Лингвини. Всё, на что он может рассчитывать — это должность уборщика. Но он тоже получает свой шанс.",
+      "duration": 111,
+      "countries": [
+        "США"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 4370148,
@@ -1428,7 +1699,13 @@
       "year": 2022,
       "genre": "фэнтези",
       "rating": 7.5,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4370148.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4370148.jpg",
+      "description": "На небольшой приморский городок обрушивается дождь из апельсинов, а вместе с фруктами с неба падает неизвестный науке мохнатый непоседливый зверёк. Одержимое апельсинами животное оказывается в домике нелюдимого старика-садовника Геннадия, который из вредности решает оставить его жить у себя, так как местная богачка жаждет заполучить необычного зверя для своей избалованной внучки. Также эта коварная женщина, владелица кондитерской фабрики, пытается выведать секрет шоколада у хозяйки маленького магазинчика — дочери Геннадия, много лет обиженной на отца.",
+      "duration": 113,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 930878,
@@ -1437,7 +1714,13 @@
       "year": 2018,
       "genre": "драма",
       "rating": 7.0,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/930878.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/930878.jpg",
+      "description": "В ноябре 1941 года в деревне Нефёдовка вчерашний курсант Николай Ивушкин был вынужден принять командование единственным уцелевшим танком и вступить в неравное противостояние с немецкой танковой ротой, приближавшейся к Москве. Силами противника командовал опытный гауптман Клаус Ягер, но это не спасло его подразделение от поражения, хоть самому ему и удалось ранить нашего курсанта.\n\nЛетом 1944 года уже пытавшийся совершить несколько побегов Ивушкин попадет в концлагерь в Тюрингии. Там же оказывается и его «старый знакомый» Ягер, который решает использовать навыки Николая для тренировки немецких кадетов. Он распоряжается собрать тому команду и выдать только что прибывшую с фронта новую модель танка Т-34, не зная, что идею побега Ивушкин не оставил.",
+      "duration": 139,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 111543,
@@ -1446,7 +1729,14 @@
       "year": 2008,
       "genre": "триллер",
       "rating": 8.5,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/111543.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/111543.jpg",
+      "description": "Бэтмен поднимает ставки в войне с криминалом. С помощью лейтенанта Джима Гордона и прокурора Харви Дента он намерен очистить улицы Готэма от преступности. Сотрудничество оказывается эффективным, но скоро они обнаружат себя посреди хаоса, развязанного восходящим криминальным гением, известным напуганным горожанам под именем Джокер.",
+      "duration": 152,
+      "countries": [
+        "США",
+        "Великобритания"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 301,
@@ -1455,7 +1745,14 @@
       "year": 1999,
       "genre": "фантастика",
       "rating": 8.5,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/301.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/301.jpg",
+      "description": "Жизнь Томаса Андерсона разделена на две части: днём он — самый обычный офисный работник, получающий нагоняи от начальства, а ночью превращается в хакера по имени Нео, и нет места в сети, куда он бы не смог проникнуть. Но однажды всё меняется. Томас узнаёт ужасающую правду о реальности.",
+      "duration": 136,
+      "countries": [
+        "США",
+        "Австралия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 679486,
@@ -1464,7 +1761,14 @@
       "year": 2017,
       "genre": "приключения",
       "rating": 8.7,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/679486.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/679486.jpg",
+      "description": "12-летний Мигель живёт в мексиканской деревушке в семье сапожников и тайно мечтает стать музыкантом. Тайно, потому что в его семье музыка считается проклятием. Когда-то его прапрадед оставил жену, прапрабабку Мигеля, ради мечты, которая теперь не даёт спокойно жить и его праправнуку. С тех пор музыкальная тема в семье стала табу. Мигель обнаруживает, что между ним и его любимым певцом Эрнесто де ла Крусом, ныне покойным, существует некая связь. Паренёк отправляется к своему кумиру в Страну Мёртвых, где встречает души предков. Мигель знакомится там с духом-скелетом по имени Гектор, который становится его проводником. Вдвоём они отправляются на поиски де ла Круса.",
+      "duration": 105,
+      "countries": [
+        "США",
+        "Мексика"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 5450038,
@@ -1473,7 +1777,14 @@
       "year": 2025,
       "genre": "криминал",
       "rating": 7.0,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5450038.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5450038.jpg",
+      "description": "Бывший британский спецназовец Левон Кейд оставил войну в прошлом и теперь работает бригадиром на стройке. Он всегда поможет в трудную минуту и не допустит несправедливости, за что его уважают коллеги. Однажды у близких ему людей бандиты похищают 19-летнюю дочь. Полиция бездействует, и Левон по просьбе родителей решает самостоятельно найти девушку и вернуть её домой.",
+      "duration": 116,
+      "countries": [
+        "США",
+        "Великобритания"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 689066,
@@ -1482,7 +1793,14 @@
       "year": 2014,
       "genre": "фантастика",
       "rating": 7.9,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/689066.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/689066.jpg",
+      "description": "Отважному путешественнику Питеру Квиллу попадает в руки таинственный артефакт, принадлежащий могущественному и безжалостному злодею Ронану, строящему коварные планы по захвату Вселенной. Питер оказывается в центре межгалактической охоты, где жертва — он сам.\n\nЕдинственный способ спасти свою жизнь — объединиться с четверкой нелюдимых изгоев: воинственным енотом по кличке Ракета, человекоподобным деревом Грутом, смертельно опасной Гаморой и одержимым жаждой мести Драксом, также известным как Разрушитель. Когда Квилл понимает, какой силой обладает украденный артефакт и какую опасность он представляет для вселенной, одиночка пойдет на все, чтобы сплотить случайных союзников для решающей битвы за судьбу галактики.",
+      "duration": 121,
+      "countries": [
+        "США",
+        "Великобритания"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 601564,
@@ -1491,7 +1809,13 @@
       "year": 2012,
       "genre": "драма",
       "rating": 8.1,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/601564.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/601564.jpg",
+      "description": "История жизни хоккеиста Валерия Харламова.",
+      "duration": 134,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 1109271,
@@ -1500,7 +1824,13 @@
       "year": 2021,
       "genre": "криминал",
       "rating": 7.3,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1109271.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1109271.jpg",
+      "description": "Майор полиции Игорь Гром известен всему Санкт-Петербургу пробивным характером и непримиримой позицией по отношению к преступникам всех мастей. Неимоверная сила, аналитический склад ума и неподкупность — всё это делает майора Грома идеальным полицейским. Но всё резко меняется с появлением человека в маске Чумного Доктора. Заявив, что его город «болен чумой беззакония», он принимается за «лечение», убивая людей, которые в своё время избежали наказания при помощи денег и влияния. Общество взбудоражено. Полиция бессильна. Игорь впервые сталкивается с трудностями в расследовании, от итогов которого может зависеть судьба всего города.",
+      "duration": 136,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 692861,
@@ -1509,7 +1839,13 @@
       "year": 2014,
       "genre": "триллер",
       "rating": 8.0,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/692861.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/692861.jpg",
+      "description": "Всё было готово для празднования пятилетия супружеской жизни, когда вдруг необъяснимо пропала виновница торжества. Остались следы борьбы в доме, кровь, которую явно пытались стереть, и цепочка подсказок в игре «охота за сокровищами» - жена ежегодно устраивала её для своего обожаемого мужа. И похоже, что эти подсказки дают шанс пролить свет на судьбу исчезнувшей.",
+      "duration": 149,
+      "countries": [
+        "США"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 5427621,
@@ -11248,7 +11584,2959 @@
       "genre": "приключения",
       "rating": 7.2,
       "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8490682.jpg"
+    },
+    {
+      "id": 5117258,
+      "title": "Онегин",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5117258.jpg"
+    },
+    {
+      "id": 5249455,
+      "title": "Майор Гром: Игра",
+      "type": "movie",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5249455.jpg"
+    },
+    {
+      "id": 5468080,
+      "title": "Иван Царевич и Серый Волк 6",
+      "type": "movie",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5468080.jpg"
+    },
+    {
+      "id": 5459137,
+      "title": "Рай под ногами матерей",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5459137.jpg"
+    },
+    {
+      "id": 5325609,
+      "title": "Неприличные гости",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5325609.jpg"
+    },
+    {
+      "id": 5366052,
+      "title": "Три кота. Зимние каникулы",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мультфильм",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5366052.jpg"
+    },
+    {
+      "id": 5995316,
+      "title": "Братья",
+      "type": "movie",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 6.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5995316.jpg"
+    },
+    {
+      "id": 5047469,
+      "title": "Любовь Советского Союза",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5047469.jpg"
+    },
+    {
+      "id": 5277148,
+      "title": "Командир",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5277148.jpg"
+    },
+    {
+      "id": 5368403,
+      "title": "Бар «МоскваЧики»",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5368403.jpg"
+    },
+    {
+      "id": 5352587,
+      "title": "Семейный переполох",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5352587.jpg"
+    },
+    {
+      "id": 5307156,
+      "title": "Лунтик. Возвращение домой",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5307156.jpg"
+    },
+    {
+      "id": 1140005,
+      "title": "10 жизней",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фэнтези",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1140005.jpg"
+    },
+    {
+      "id": 5457523,
+      "title": "Леди Баг и Супер-Кот: Лондон. На краю времени",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5457523.jpg"
+    },
+    {
+      "id": 4666604,
+      "title": "Пальма 2",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4666604.jpg"
+    },
+    {
+      "id": 5458881,
+      "title": "Любовь зла",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5458881.jpg"
+    },
+    {
+      "id": 968031,
+      "title": "Бордерлендс",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/968031.jpg"
+    },
+    {
+      "id": 5089021,
+      "title": "Блиндаж",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5089021.jpg"
+    },
+    {
+      "id": 5437097,
+      "title": "Тайна в её глазах",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5437097.jpg"
+    },
+    {
+      "id": 1346361,
+      "title": "Пророк. История Александра Пушкина",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1346361.jpg"
+    },
+    {
+      "id": 5406956,
+      "title": "Жизнь Чака",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5406956.jpg"
+    },
+    {
+      "id": 441406,
+      "title": "Ворон",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/441406.jpg"
+    },
+    {
+      "id": 4992369,
+      "title": "Неожиданные связи",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4992369.jpg"
+    },
+    {
+      "id": 4540126,
+      "title": "Дюна: Часть вторая",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4540126.jpg"
+    },
+    {
+      "id": 1008444,
+      "title": "Дэдпул и Росомаха",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1008444.jpg"
+    },
+    {
+      "id": 5417693,
+      "title": "Олень",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5417693.jpg"
+    },
+    {
+      "id": 6706155,
+      "title": "Руки Вверх!",
+      "type": "movie",
+      "year": 2024,
+      "genre": "биография",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6706155.jpg"
+    },
+    {
+      "id": 988749,
+      "title": "Приключения Паддингтона 3",
+      "type": "movie",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/988749.jpg"
+    },
+    {
+      "id": 5095615,
+      "title": "Как взломать экзамен",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5095615.jpg"
+    },
+    {
+      "id": 4745604,
+      "title": "Из глубины",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 6.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4745604.jpg"
+    },
+    {
+      "id": 4987361,
+      "title": "Конклав",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4987361.jpg"
+    },
+    {
+      "id": 5313869,
+      "title": "Зять",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5313869.jpg"
+    },
+    {
+      "id": 7144323,
+      "title": "Боб Тревино поставил лайк",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7144323.jpg"
+    },
+    {
+      "id": 4766559,
+      "title": "Веном: Последний танец",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4766559.jpg"
+    },
+    {
+      "id": 5102255,
+      "title": "Головоломка 2",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фэнтези",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5102255.jpg"
+    },
+    {
+      "id": 5230098,
+      "title": "Финист. Первый богатырь",
+      "type": "movie",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5230098.jpg"
+    },
+    {
+      "id": 7605663,
+      "title": "Диодорова. Против течения",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7605663.jpg"
+    },
+    {
+      "id": 6099741,
+      "title": "Где наши деньги?",
+      "type": "movie",
+      "year": 2024,
+      "genre": "криминал",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6099741.jpg"
+    },
+    {
+      "id": 5503483,
+      "title": "Карина",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5503483.jpg"
+    },
+    {
+      "id": 5411604,
+      "title": "Лотерея",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5411604.jpg"
+    },
+    {
+      "id": 5515407,
+      "title": "По любви",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5515407.jpg"
+    },
+    {
+      "id": 5379163,
+      "title": "Один день в Стамбуле",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5379163.jpg"
+    },
+    {
+      "id": 6092619,
+      "title": "Операция «Панда»",
+      "type": "movie",
+      "year": 2024,
+      "genre": "боевик",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6092619.jpg"
+    },
+    {
+      "id": 6719083,
+      "title": "Омар в большом кино",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6719083.jpg"
+    },
+    {
+      "id": 5098653,
+      "title": "Ущелье",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5098653.jpg"
+    },
+    {
+      "id": 1004203,
+      "title": "Мой дикий друг",
+      "type": "movie",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1004203.jpg"
+    },
+    {
+      "id": 5421871,
+      "title": "Уралочка",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5421871.jpg"
+    },
+    {
+      "id": 5422683,
+      "title": "Затерянные",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5422683.jpg"
+    },
+    {
+      "id": 5089025,
+      "title": "Водитель-олигарх",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5089025.jpg"
+    },
+    {
+      "id": 6429304,
+      "title": "Маша и Медведь: Парк чудес",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мультфильм",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6429304.jpg"
+    },
+    {
+      "id": 5636663,
+      "title": "Через год в это же время",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5636663.jpg"
+    },
+    {
+      "id": 5235275,
+      "title": "Домовой",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фэнтези",
+      "rating": 6.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5235275.jpg"
+    },
+    {
+      "id": 1346358,
+      "title": "Летучий корабль",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 5.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1346358.jpg"
+    },
+    {
+      "id": 5900449,
+      "title": "Дети леса",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фэнтези",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5900449.jpg"
+    },
+    {
+      "id": 5430476,
+      "title": "Затерянные в джунглях",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5430476.jpg"
+    },
+    {
+      "id": 5417580,
+      "title": "Рейс навылет",
+      "type": "movie",
+      "year": 2024,
+      "genre": "криминал",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5417580.jpg"
+    },
+    {
+      "id": 5451418,
+      "title": "Особо опасный пассажир",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5451418.jpg"
+    },
+    {
+      "id": 5580907,
+      "title": "Время вернуться",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5580907.jpg"
+    },
+    {
+      "id": 5429847,
+      "title": "Синистер. Пожиратель душ",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5429847.jpg"
+    },
+    {
+      "id": 5449125,
+      "title": "Плохая девочка",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 5.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5449125.jpg"
+    },
+    {
+      "id": 5424446,
+      "title": "Агент на уикенд",
+      "type": "movie",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5424446.jpg"
+    },
+    {
+      "id": 4887347,
+      "title": "Чужой: Ромул",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4887347.jpg"
+    },
+    {
+      "id": 5309059,
+      "title": "Культурная комедия",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5309059.jpg"
+    },
+    {
+      "id": 6613962,
+      "title": "Кибертакси",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6613962.jpg"
+    },
+    {
+      "id": 5309411,
+      "title": "Проклятие «Зов могилы»",
+      "type": "movie",
+      "year": 2024,
+      "genre": "ужасы",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5309411.jpg"
+    },
+    {
+      "id": 5377801,
+      "title": "7 дней, 7 ночей",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5377801.jpg"
+    },
+    {
+      "id": 5411536,
+      "title": "Ужасающий 3",
+      "type": "movie",
+      "year": 2024,
+      "genre": "ужасы",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5411536.jpg"
+    },
+    {
+      "id": 5495322,
+      "title": "Холоп. Великолепный век",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5495322.jpg"
+    },
+    {
+      "id": 5453069,
+      "title": "Мелочи жизни",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5453069.jpg"
+    },
+    {
+      "id": 5638367,
+      "title": "Синяя тюрьма: Блю Лок — Эпизод Наги",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5638367.jpg"
+    },
+    {
+      "id": 5504261,
+      "title": "Партенопа",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5504261.jpg"
+    },
+    {
+      "id": 5089032,
+      "title": "Ненормальный",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5089032.jpg"
+    },
+    {
+      "id": 5457899,
+      "title": "Дикий робот",
+      "type": "movie",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5457899.jpg"
+    },
+    {
+      "id": 4815574,
+      "title": "Элла и чёрный ягуар",
+      "type": "movie",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4815574.jpg"
+    },
+    {
+      "id": 5902043,
+      "title": "Мое любимое привидение",
+      "type": "movie",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5902043.jpg"
+    },
+    {
+      "id": 6648593,
+      "title": "Заманback",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6648593.jpg"
+    },
+    {
+      "id": 5445502,
+      "title": "Смотри на меня!",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5445502.jpg"
+    },
+    {
+      "id": 1048253,
+      "title": "Носферату",
+      "type": "movie",
+      "year": 2024,
+      "genre": "ужасы",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1048253.jpg"
+    },
+    {
+      "id": 1388409,
+      "title": "Фуриоса: Хроники Безумного Макса",
+      "type": "movie",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1388409.jpg"
+    },
+    {
+      "id": 5119634,
+      "title": "Втроём",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5119634.jpg"
+    },
+    {
+      "id": 5447041,
+      "title": "Любовь со второго взгляда",
+      "type": "movie",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5447041.jpg"
+    },
+    {
+      "id": 1189787,
+      "title": "Киберслав",
+      "type": "tv",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1189787.jpg"
+    },
+    {
+      "id": 5331465,
+      "title": "Я знаю, кто тебя убил",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5331465.jpg"
+    },
+    {
+      "id": 5305956,
+      "title": "Точка ноль",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5305956.jpg"
+    },
+    {
+      "id": 6553560,
+      "title": "Далёкий город",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6553560.jpg"
+    },
+    {
+      "id": 5377359,
+      "title": "Преступление и наказание",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5377359.jpg"
+    },
+    {
+      "id": 1394131,
+      "title": "Fallout",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1394131.jpg"
+    },
+    {
+      "id": 5394459,
+      "title": "жЫЫЫзнь",
+      "type": "tv",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5394459.jpg"
+    },
+    {
+      "id": 5357681,
+      "title": "Неверные",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5357681.jpg"
+    },
+    {
+      "id": 5365464,
+      "title": "Горький 53",
+      "type": "tv",
+      "year": 2024,
+      "genre": "криминал",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5365464.jpg"
+    },
+    {
+      "id": 5374681,
+      "title": "Операция «Карпаты»",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5374681.jpg"
+    },
+    {
+      "id": 6339996,
+      "title": "Самый известный диктор создаёт самый великий в мире клан",
+      "type": "tv",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6339996.jpg"
+    },
+    {
+      "id": 6274155,
+      "title": "Гудбай",
+      "type": "tv",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6274155.jpg"
+    },
+    {
+      "id": 5305583,
+      "title": "Трасса",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5305583.jpg"
+    },
+    {
+      "id": 4867443,
+      "title": "Лихие",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4867443.jpg"
+    },
+    {
+      "id": 5999133,
+      "title": "Цветы жизни",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5999133.jpg"
+    },
+    {
+      "id": 5354638,
+      "title": "Ночной",
+      "type": "tv",
+      "year": 2024,
+      "genre": "детектив",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5354638.jpg"
+    },
+    {
+      "id": 5918621,
+      "title": "Граница миров",
+      "type": "tv",
+      "year": 2024,
+      "genre": "фэнтези",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5918621.jpg"
+    },
+    {
+      "id": 5916095,
+      "title": "Демис и Марина",
+      "type": "tv",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5916095.jpg"
+    },
+    {
+      "id": 5458831,
+      "title": "Дандадан",
+      "type": "tv",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5458831.jpg"
+    },
+    {
+      "id": 5356047,
+      "title": "Овчарка",
+      "type": "tv",
+      "year": 2024,
+      "genre": "детектив",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5356047.jpg"
+    },
+    {
+      "id": 5580884,
+      "title": "Костя — Вера",
+      "type": "tv",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5580884.jpg"
+    },
+    {
+      "id": 4470538,
+      "title": "Плевако",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4470538.jpg"
+    },
+    {
+      "id": 5366080,
+      "title": "Как Деревянко Ломоносова играл",
+      "type": "tv",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5366080.jpg"
+    },
+    {
+      "id": 5310818,
+      "title": "Первый класс",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5310818.jpg"
+    },
+    {
+      "id": 5217330,
+      "title": "Падшие",
+      "type": "tv",
+      "year": 2024,
+      "genre": "фэнтези",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5217330.jpg"
+    },
+    {
+      "id": 6022338,
+      "title": "Аля иногда кокетничает со мной по-русски",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6022338.jpg"
+    },
+    {
+      "id": 6224623,
+      "title": "Лейла",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6224623.jpg"
+    },
+    {
+      "id": 5260337,
+      "title": "Враг у ворот",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5260337.jpg"
+    },
+    {
+      "id": 5250278,
+      "title": "Обреченные на славу",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5250278.jpg"
+    },
+    {
+      "id": 4681860,
+      "title": "Челюскин. Первые",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4681860.jpg"
+    },
+    {
+      "id": 5376320,
+      "title": "Барсукот. Очень зверский детектив",
+      "type": "tv",
+      "year": 2024,
+      "genre": "детектив",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5376320.jpg"
+    },
+    {
+      "id": 5418030,
+      "title": "Многодетство",
+      "type": "tv",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5418030.jpg"
+    },
+    {
+      "id": 5060152,
+      "title": "Наследники. Дар крови",
+      "type": "tv",
+      "year": 2024,
+      "genre": "фэнтези",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5060152.jpg"
+    },
+    {
+      "id": 6164017,
+      "title": "Семья по выбору",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6164017.jpg"
+    },
+    {
+      "id": 5942003,
+      "title": "Перевоплотился в седьмого принца, так что я буду совершенствовать свою магию как захочу",
+      "type": "tv",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5942003.jpg"
+    },
+    {
+      "id": 749562,
+      "title": "Сёгун",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/749562.jpg"
+    },
+    {
+      "id": 6978183,
+      "title": "Минута тишины",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6978183.jpg"
+    },
+    {
+      "id": 6144556,
+      "title": "Мёртвая точка",
+      "type": "tv",
+      "year": 2024,
+      "genre": "детектив",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6144556.jpg"
+    },
+    {
+      "id": 6224621,
+      "title": "Чёрное сердце",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6224621.jpg"
+    },
+    {
+      "id": 1435343,
+      "title": "Джентльмены",
+      "type": "tv",
+      "year": 2024,
+      "genre": "криминал",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1435343.jpg"
+    },
+    {
+      "id": 6339956,
+      "title": "Плачущий призрак на пенсии",
+      "type": "tv",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6339956.jpg"
+    },
+    {
+      "id": 5360026,
+      "title": "Бедные смеются, богатые плачут",
+      "type": "tv",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5360026.jpg"
+    },
+    {
+      "id": 5307847,
+      "title": "Постучись в мою дверь в Москве",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 5.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5307847.jpg"
+    },
+    {
+      "id": 5190525,
+      "title": "Престиж",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5190525.jpg"
+    },
+    {
+      "id": 5230828,
+      "title": "Поднятие уровня в одиночку",
+      "type": "tv",
+      "year": 2024,
+      "genre": "боевик",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5230828.jpg"
+    },
+    {
+      "id": 5461927,
+      "title": "День Шакала",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5461927.jpg"
+    },
+    {
+      "id": 6600765,
+      "title": "В тени больших чисел",
+      "type": "tv",
+      "year": 2024,
+      "genre": "криминал",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6600765.jpg"
+    },
+    {
+      "id": 5617875,
+      "title": "Солнце, море, два ствола",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5617875.jpg"
+    },
+    {
+      "id": 5430480,
+      "title": "Комбинация",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5430480.jpg"
+    },
+    {
+      "id": 5509279,
+      "title": "Подростки в космосе",
+      "type": "tv",
+      "year": 2024,
+      "genre": "фантастика",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5509279.jpg"
+    },
+    {
+      "id": 5500674,
+      "title": "1001 ночь. Легенда о Гаударе",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5500674.jpg"
+    },
+    {
+      "id": 5058159,
+      "title": "Купцы и дети",
+      "type": "tv",
+      "year": 2024,
+      "genre": "комедия",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5058159.jpg"
+    },
+    {
+      "id": 5117214,
+      "title": "Тень Чикатило",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5117214.jpg"
+    },
+    {
+      "id": 5024113,
+      "title": "Тёмная материя",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5024113.jpg"
+    },
+    {
+      "id": 4909559,
+      "title": "Лэндмен",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4909559.jpg"
+    },
+    {
+      "id": 5088584,
+      "title": "Хвост Феи: Столетний квест",
+      "type": "tv",
+      "year": 2024,
+      "genre": "боевик",
+      "rating": 8.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5088584.jpg"
+    },
+    {
+      "id": 4693201,
+      "title": "Задача трёх тел",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4693201.jpg"
+    },
+    {
+      "id": 6559792,
+      "title": "Чёрные начинают – белые выигрывают",
+      "type": "tv",
+      "year": 2024,
+      "genre": "детектив",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6559792.jpg"
+    },
+    {
+      "id": 5941145,
+      "title": "Кукушонок",
+      "type": "tv",
+      "year": 2024,
+      "genre": "детектив",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5941145.jpg"
+    },
+    {
+      "id": 5424970,
+      "title": "Шальные карты",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5424970.jpg"
+    },
+    {
+      "id": 5506021,
+      "title": "19-й этаж",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5506021.jpg"
+    },
+    {
+      "id": 5452974,
+      "title": "Ассасины. Начало",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5452974.jpg"
+    },
+    {
+      "id": 5376684,
+      "title": "Фарма",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5376684.jpg"
+    },
+    {
+      "id": 4852097,
+      "title": "Презумпция невиновности",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4852097.jpg"
+    },
+    {
+      "id": 5456445,
+      "title": "Бахар",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5456445.jpg"
+    },
+    {
+      "id": 5592795,
+      "title": "Майор и Меймун",
+      "type": "tv",
+      "year": 2024,
+      "genre": "детектив",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5592795.jpg"
+    },
+    {
+      "id": 5499519,
+      "title": "Большой потенциал",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5499519.jpg"
+    },
+    {
+      "id": 6692905,
+      "title": "Ми-ми-мишки: Игрультики",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мультфильм",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6692905.jpg"
+    },
+    {
+      "id": 5398898,
+      "title": "Кто быстрее?",
+      "type": "tv",
+      "year": 2024,
+      "genre": "криминал",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5398898.jpg"
+    },
+    {
+      "id": 5100722,
+      "title": "Ангелы района",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5100722.jpg"
+    },
+    {
+      "id": 5417362,
+      "title": "Первый номер",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5417362.jpg"
+    },
+    {
+      "id": 5454228,
+      "title": "Макстон-холл",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5454228.jpg"
+    },
+    {
+      "id": 7109663,
+      "title": "Парадоксальный навык «Мастер фруктов»: Навык, позволяющий есть бесконечное число фруктов (правда, вы умрёте, лишь откусив их)",
+      "type": "tv",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7109663.jpg"
+    },
+    {
+      "id": 5458390,
+      "title": "Ветреный холм",
+      "type": "tv",
+      "year": 2024,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5458390.jpg"
+    },
+    {
+      "id": 5139869,
+      "title": "Санктуарий: История ведьмы",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5139869.jpg"
+    },
+    {
+      "id": 4716184,
+      "title": "Цирк!",
+      "type": "tv",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4716184.jpg"
+    },
+    {
+      "id": 4998799,
+      "title": "Загляни ему в голову",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4998799.jpg"
+    },
+    {
+      "id": 4889432,
+      "title": "Все совпадения неслучайны",
+      "type": "tv",
+      "year": 2024,
+      "genre": "триллер",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4889432.jpg"
+    },
+    {
+      "id": 5461263,
+      "title": "Участок № 13",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5461263.jpg"
+    },
+    {
+      "id": 5992551,
+      "title": "Волшебница и злой офицер",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5992551.jpg"
+    },
+    {
+      "id": 5927251,
+      "title": "Сладкая ловушка",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5927251.jpg"
+    },
+    {
+      "id": 8297709,
+      "title": "Команда Флоры. Экопатруль",
+      "type": "tv",
+      "year": 2024,
+      "genre": "приключения",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8297709.jpg"
+    },
+    {
+      "id": 5506167,
+      "title": "Влюбиться",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5506167.jpg"
+    },
+    {
+      "id": 5907981,
+      "title": "Ронин",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5907981.jpg"
+    },
+    {
+      "id": 5457394,
+      "title": "Хватай Сон-джэ и беги",
+      "type": "tv",
+      "year": 2024,
+      "genre": "мелодрама",
+      "rating": 8.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5457394.jpg"
+    },
+    {
+      "id": 5368248,
+      "title": "Не одна дома",
+      "type": "movie",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5368248.jpg"
+    },
+    {
+      "id": 5189350,
+      "title": "Непослушная",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 5.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5189350.jpg"
+    },
+    {
+      "id": 5457596,
+      "title": "Леди Баг и Супер-Кот из Альтернативной Вселенной: Приключения в Париже",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5457596.jpg"
+    },
+    {
+      "id": 1311129,
+      "title": "Воздух",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1311129.jpg"
+    },
+    {
+      "id": 4850165,
+      "title": "Телохранитель на фрилансе",
+      "type": "movie",
+      "year": 2023,
+      "genre": "боевик",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4850165.jpg"
+    },
+    {
+      "id": 5431615,
+      "title": "Чебурашка. Выходной",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5431615.jpg"
+    },
+    {
+      "id": 4664634,
+      "title": "Оппенгеймер",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4664634.jpg"
+    },
+    {
+      "id": 4477067,
+      "title": "Уикенд с батей",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4477067.jpg"
+    },
+    {
+      "id": 4771048,
+      "title": "Гром: Трудное детство",
+      "type": "movie",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4771048.jpg"
+    },
+    {
+      "id": 1395369,
+      "title": "Леди Баг и Супер-Кот: Пробуждение силы",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1395369.jpg"
+    },
+    {
+      "id": 4384109,
+      "title": "Белая птица: Новое чудо",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4384109.jpg"
+    },
+    {
+      "id": 4920181,
+      "title": "Хоккейные папы",
+      "type": "movie",
+      "year": 2023,
+      "genre": "семейный",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4920181.jpg"
+    },
+    {
+      "id": 5368179,
+      "title": "Баба Мороз и тайна Нового года",
+      "type": "movie",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5368179.jpg"
+    },
+    {
+      "id": 5257393,
+      "title": "Вася не в себе",
+      "type": "movie",
+      "year": 2023,
+      "genre": "фантастика",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5257393.jpg"
+    },
+    {
+      "id": 4686066,
+      "title": "Поехавшая",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4686066.jpg"
+    },
+    {
+      "id": 4368100,
+      "title": "Три мушкетёра: Д’Артаньян",
+      "type": "movie",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4368100.jpg"
+    },
+    {
+      "id": 5105855,
+      "title": "Одна жизнь",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5105855.jpg"
+    },
+    {
+      "id": 5194326,
+      "title": "Яга и книга заклинаний",
+      "type": "movie",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5194326.jpg"
+    },
+    {
+      "id": 5413371,
+      "title": "Кибердеревня. Новый год",
+      "type": "movie",
+      "year": 2023,
+      "genre": "фантастика",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5413371.jpg"
+    },
+    {
+      "id": 1071383,
+      "title": "Мальчик и птица",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1071383.jpg"
+    },
+    {
+      "id": 4485219,
+      "title": "Снегирь",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4485219.jpg"
+    },
+    {
+      "id": 1289334,
+      "title": "Голодные игры: Баллада о змеях и певчих птицах",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1289334.jpg"
+    },
+    {
+      "id": 5249392,
+      "title": "Царевны и Таинственная гостья",
+      "type": "movie",
+      "year": 2023,
+      "genre": "фэнтези",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5249392.jpg"
+    },
+    {
+      "id": 792166,
+      "title": "В плену стихии",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/792166.jpg"
+    },
+    {
+      "id": 4968810,
+      "title": "Падение империи",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4968810.jpg"
+    },
+    {
+      "id": 478052,
+      "title": "Барби",
+      "type": "movie",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/478052.jpg"
+    },
+    {
+      "id": 5089024,
+      "title": "Конец славы",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5089024.jpg"
+    },
+    {
+      "id": 5212124,
+      "title": "Собиратель душ",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 5.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5212124.jpg"
+    },
+    {
+      "id": 5069690,
+      "title": "Земмельвейс",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5069690.jpg"
+    },
+    {
+      "id": 5264991,
+      "title": "Маша и Медведь: Скажите «Ой!»",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5264991.jpg"
+    },
+    {
+      "id": 5101673,
+      "title": "Хитровка. Знак четырех",
+      "type": "movie",
+      "year": 2023,
+      "genre": "детектив",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5101673.jpg"
+    },
+    {
+      "id": 5283168,
+      "title": "Идеальные дни",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5283168.jpg"
+    },
+    {
+      "id": 1044280,
+      "title": "Стражи Галактики. Часть 3",
+      "type": "movie",
+      "year": 2023,
+      "genre": "фантастика",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1044280.jpg"
+    },
+    {
+      "id": 5421975,
+      "title": "Ивановы-Ивановы. Новогодние каникулы",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5421975.jpg"
+    },
+    {
+      "id": 4947994,
+      "title": "Территория зла",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4947994.jpg"
+    },
+    {
+      "id": 5425709,
+      "title": "Дастур",
+      "type": "movie",
+      "year": 2023,
+      "genre": "ужасы",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5425709.jpg"
+    },
+    {
+      "id": 1253841,
+      "title": "Повелитель ветра",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1253841.jpg"
+    },
+    {
+      "id": 4987450,
+      "title": "Моя жена – киллер",
+      "type": "movie",
+      "year": 2023,
+      "genre": "боевик",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4987450.jpg"
+    },
+    {
+      "id": 4484927,
+      "title": "Праведник",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4484927.jpg"
+    },
+    {
+      "id": 4542838,
+      "title": "После. Навсегда",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4542838.jpg"
+    },
+    {
+      "id": 1219177,
+      "title": "Человек-паук: Паутина вселенных",
+      "type": "movie",
+      "year": 2023,
+      "genre": "фантастика",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1219177.jpg"
+    },
+    {
+      "id": 4948870,
+      "title": "Сплетение судеб",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4948870.jpg"
+    },
+    {
+      "id": 4948912,
+      "title": "Кухня со звездами",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4948912.jpg"
+    },
+    {
+      "id": 4886624,
+      "title": "Я делаю шаг",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4886624.jpg"
+    },
+    {
+      "id": 5306496,
+      "title": "Новогодний шеф",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5306496.jpg"
+    },
+    {
+      "id": 4860001,
+      "title": "Мистер Блейк к вашим услугам",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4860001.jpg"
+    },
+    {
+      "id": 5045951,
+      "title": "О чём говорят мужчины. Простые удовольствия",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5045951.jpg"
+    },
+    {
+      "id": 5236765,
+      "title": "Непосредственно Каха. Другой фильм",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 2.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5236765.jpg"
+    },
+    {
+      "id": 4747499,
+      "title": "О чем говорят незнакомцы",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4747499.jpg"
+    },
+    {
+      "id": 5094888,
+      "title": "Хитмен. Последнее дело",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5094888.jpg"
+    },
+    {
+      "id": 952158,
+      "title": "Пять ночей с Фредди",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/952158.jpg"
+    },
+    {
+      "id": 5005446,
+      "title": "Стальная хватка",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5005446.jpg"
+    },
+    {
+      "id": 4493006,
+      "title": "Я хочу! Я буду!",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4493006.jpg"
+    },
+    {
+      "id": 5356063,
+      "title": "Руслан и Людмила. Больше, чем сказка",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мультфильм",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5356063.jpg"
+    },
+    {
+      "id": 4703806,
+      "title": "Мегалодон",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 5.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4703806.jpg"
+    },
+    {
+      "id": 4910679,
+      "title": "Анатомия падения",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4910679.jpg"
+    },
+    {
+      "id": 4991138,
+      "title": "Меч короля",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4991138.jpg"
+    },
+    {
+      "id": 5106076,
+      "title": "Моя вина",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5106076.jpg"
+    },
+    {
+      "id": 5025101,
+      "title": "Отчаянные наследники",
+      "type": "movie",
+      "year": 2023,
+      "genre": "детектив",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5025101.jpg"
+    },
+    {
+      "id": 5096161,
+      "title": "Кто убил BlackBerry",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5096161.jpg"
+    },
+    {
+      "id": 5091058,
+      "title": "Добро пожаловать в семью: Повар из Неаполя",
+      "type": "movie",
+      "year": 2023,
+      "genre": "криминал",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5091058.jpg"
+    },
+    {
+      "id": 5404799,
+      "title": "Достучаться до небес 2",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5404799.jpg"
+    },
+    {
+      "id": 5134592,
+      "title": "Танцуй, Селёдка!",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5134592.jpg"
+    },
+    {
+      "id": 1390797,
+      "title": "Великая",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1390797.jpg"
+    },
+    {
+      "id": 4729320,
+      "title": "На солнце, вдоль рядов кукурузы",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4729320.jpg"
+    },
+    {
+      "id": 5376381,
+      "title": "Моё прекрасное несчастье 2",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5376381.jpg"
+    },
+    {
+      "id": 4946926,
+      "title": "57 секунд",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4946926.jpg"
+    },
+    {
+      "id": 4919766,
+      "title": "Винни-Пух: Кровь и мёд",
+      "type": "movie",
+      "year": 2023,
+      "genre": "ужасы",
+      "rating": 4.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4919766.jpg"
+    },
+    {
+      "id": 4396438,
+      "title": "Бедные-несчастные",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4396438.jpg"
+    },
+    {
+      "id": 4395219,
+      "title": "Мой Хатико",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4395219.jpg"
+    },
+    {
+      "id": 5235230,
+      "title": "За Палыча!",
+      "type": "movie",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5235230.jpg"
+    },
+    {
+      "id": 4715481,
+      "title": "Дыхание",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4715481.jpg"
+    },
+    {
+      "id": 4710734,
+      "title": "Ответственная гражданка",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4710734.jpg"
+    },
+    {
+      "id": 5160497,
+      "title": "Присцилла: Элвис и я",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5160497.jpg"
+    },
+    {
+      "id": 762646,
+      "title": "Подземелья и драконы: Честь среди воров",
+      "type": "movie",
+      "year": 2023,
+      "genre": "боевик",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/762646.jpg"
+    },
+    {
+      "id": 4514472,
+      "title": "Свидание с монстром",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4514472.jpg"
+    },
+    {
+      "id": 1138971,
+      "title": "Первый день моей жизни",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1138971.jpg"
+    },
+    {
+      "id": 1370480,
+      "title": "Телефонные мошенники",
+      "type": "movie",
+      "year": 2023,
+      "genre": "криминал",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1370480.jpg"
+    },
+    {
+      "id": 1077781,
+      "title": "Убийцы цветочной луны",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1077781.jpg"
+    },
+    {
+      "id": 4889667,
+      "title": "Элементарно",
+      "type": "movie",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4889667.jpg"
+    },
+    {
+      "id": 4961757,
+      "title": "Криминальный город: Разборки в Пусане",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4961757.jpg"
+    },
+    {
+      "id": 5454708,
+      "title": "В ловушке",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 6.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5454708.jpg"
+    },
+    {
+      "id": 1044002,
+      "title": "Гран туризмо",
+      "type": "movie",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1044002.jpg"
+    },
+    {
+      "id": 5080630,
+      "title": "Пила X",
+      "type": "movie",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5080630.jpg"
+    },
+    {
+      "id": 5378574,
+      "title": "Мошенники",
+      "type": "tv",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5378574.jpg"
+    },
+    {
+      "id": 839458,
+      "title": "Одни из нас",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/839458.jpg"
+    },
+    {
+      "id": 5001375,
+      "title": "Жить жизнь",
+      "type": "tv",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5001375.jpg"
+    },
+    {
+      "id": 5430583,
+      "title": "Чик-Чирикино",
+      "type": "tv",
+      "year": 2023,
+      "genre": "мультфильм",
+      "rating": 9.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5430583.jpg"
+    },
+    {
+      "id": 5249693,
+      "title": "Пилигрим",
+      "type": "tv",
+      "year": 2023,
+      "genre": "детектив",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5249693.jpg"
+    },
+    {
+      "id": 4895610,
+      "title": "Как друзья Захара женили",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4895610.jpg"
+    },
+    {
+      "id": 5411887,
+      "title": "Смешарики снимают кино",
+      "type": "tv",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 8.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5411887.jpg"
+    },
+    {
+      "id": 5292981,
+      "title": "Юность",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5292981.jpg"
+    },
+    {
+      "id": 5046557,
+      "title": "Райцентр",
+      "type": "tv",
+      "year": 2023,
+      "genre": "детектив",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5046557.jpg"
+    },
+    {
+      "id": 4974350,
+      "title": "АльфаРомео",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4974350.jpg"
+    },
+    {
+      "id": 5420635,
+      "title": "Спрячь меня",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5420635.jpg"
+    },
+    {
+      "id": 5235023,
+      "title": "Совершенно другой",
+      "type": "tv",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5235023.jpg"
+    },
+    {
+      "id": 5212502,
+      "title": "Гюльджемаль",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5212502.jpg"
+    },
+    {
+      "id": 5001226,
+      "title": "Разрешите обратиться",
+      "type": "tv",
+      "year": 2023,
+      "genre": "криминал",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5001226.jpg"
+    },
+    {
+      "id": 5319826,
+      "title": "Если сильно полюбишь",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5319826.jpg"
+    },
+    {
+      "id": 4541515,
+      "title": "Укрытие",
+      "type": "tv",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4541515.jpg"
+    },
+    {
+      "id": 5352588,
+      "title": "Букины",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5352588.jpg"
+    },
+    {
+      "id": 5139807,
+      "title": "Семья",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5139807.jpg"
+    },
+    {
+      "id": 5129278,
+      "title": "ГДР",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5129278.jpg"
+    },
+    {
+      "id": 5388149,
+      "title": "Маша и Медведь. Сезон 7",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5388149.jpg"
+    },
+    {
+      "id": 4786341,
+      "title": "Адский рай",
+      "type": "tv",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4786341.jpg"
+    },
+    {
+      "id": 1111703,
+      "title": "Трейдер",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1111703.jpg"
+    },
+    {
+      "id": 4918926,
+      "title": "Объяснялкины",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4918926.jpg"
+    },
+    {
+      "id": 5401330,
+      "title": "Праздники",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5401330.jpg"
+    },
+    {
+      "id": 4380815,
+      "title": "Балет",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4380815.jpg"
+    },
+    {
+      "id": 5331610,
+      "title": "Семья по правилам и без",
+      "type": "tv",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5331610.jpg"
+    },
+    {
+      "id": 5227257,
+      "title": "Диагноз «Везучая»",
+      "type": "tv",
+      "year": 2023,
+      "genre": "криминал",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5227257.jpg"
+    },
+    {
+      "id": 5117259,
+      "title": "Трепачи",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5117259.jpg"
+    },
+    {
+      "id": 5270353,
+      "title": "Кулинарные скитания в параллельном мире",
+      "type": "tv",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5270353.jpg"
+    },
+    {
+      "id": 5420584,
+      "title": "Дикий",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5420584.jpg"
+    },
+    {
+      "id": 5306366,
+      "title": "Большой дом",
+      "type": "tv",
+      "year": 2023,
+      "genre": "детектив",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5306366.jpg"
+    },
+    {
+      "id": 5047301,
+      "title": "Красный 5",
+      "type": "tv",
+      "year": 2023,
+      "genre": "фантастика",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5047301.jpg"
+    },
+    {
+      "id": 4998767,
+      "title": "Большая вода",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4998767.jpg"
+    },
+    {
+      "id": 5149270,
+      "title": "Волшебный участок",
+      "type": "tv",
+      "year": 2023,
+      "genre": "детектив",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5149270.jpg"
+    },
+    {
+      "id": 5244127,
+      "title": "Ухожу красиво",
+      "type": "tv",
+      "year": 2023,
+      "genre": "криминал",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5244127.jpg"
+    },
+    {
+      "id": 5147827,
+      "title": "Абсолютное зло",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5147827.jpg"
+    },
+    {
+      "id": 4324714,
+      "title": "Ходячие мертвецы: Дэрил Диксон",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4324714.jpg"
+    },
+    {
+      "id": 5333424,
+      "title": "Бар «Один звонок»",
+      "type": "tv",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5333424.jpg"
+    },
+    {
+      "id": 5154341,
+      "title": "Светлый пепел луны",
+      "type": "tv",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5154341.jpg"
+    },
+    {
+      "id": 5020984,
+      "title": "Актрисы",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5020984.jpg"
+    },
+    {
+      "id": 5364646,
+      "title": "Расплата",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5364646.jpg"
+    },
+    {
+      "id": 4898924,
+      "title": "Ходячие мертвецы: Мертвый город",
+      "type": "tv",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4898924.jpg"
+    },
+    {
+      "id": 5134511,
+      "title": "Короче, план такой",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5134511.jpg"
+    },
+    {
+      "id": 5257257,
+      "title": "Контуженный",
+      "type": "tv",
+      "year": 2023,
+      "genre": "детектив",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5257257.jpg"
+    },
+    {
+      "id": 5258557,
+      "title": "Монолог фармацевта",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5258557.jpg"
+    },
+    {
+      "id": 5276678,
+      "title": "Мерцающий арбуз",
+      "type": "tv",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 8.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5276678.jpg"
+    },
+    {
+      "id": 5451289,
+      "title": "Боевой континент 2: Непревзойдённый клан Тан",
+      "type": "tv",
+      "year": 2023,
+      "genre": "боевик",
+      "rating": 9.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5451289.jpg"
+    },
+    {
+      "id": 5401261,
+      "title": "Диностер",
+      "type": "tv",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 8.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5401261.jpg"
+    },
+    {
+      "id": 5306406,
+      "title": "Куплю актрису",
+      "type": "tv",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5306406.jpg"
+    },
+    {
+      "id": 4765525,
+      "title": "Мэйфейрские ведьмы",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4765525.jpg"
+    },
+    {
+      "id": 5247444,
+      "title": "Макс и Гусь",
+      "type": "tv",
+      "year": 2023,
+      "genre": "криминал",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5247444.jpg"
+    },
+    {
+      "id": 4540940,
+      "title": "Задача трёх тел",
+      "type": "tv",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4540940.jpg"
+    },
+    {
+      "id": 5431516,
+      "title": "MEOW",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5431516.jpg"
+    },
+    {
+      "id": 4728548,
+      "title": "Открытый брак",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4728548.jpg"
+    },
+    {
+      "id": 5351539,
+      "title": "Зовите Ермолова!",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5351539.jpg"
+    },
+    {
+      "id": 5421873,
+      "title": "Котострофа",
+      "type": "tv",
+      "year": 2023,
+      "genre": "фантастика",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5421873.jpg"
+    },
+    {
+      "id": 5398176,
+      "title": "Удивительный цифровой цирк",
+      "type": "tv",
+      "year": 2023,
+      "genre": "фантастика",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5398176.jpg"
+    },
+    {
+      "id": 5365544,
+      "title": "Саша и Питер",
+      "type": "tv",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5365544.jpg"
+    },
+    {
+      "id": 5359984,
+      "title": "Политех",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5359984.jpg"
+    },
+    {
+      "id": 5396107,
+      "title": "Кибердеревня: Экстра",
+      "type": "tv",
+      "year": 2023,
+      "genre": "документальный",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5396107.jpg"
+    },
+    {
+      "id": 5297246,
+      "title": "Слабейший монстр",
+      "type": "tv",
+      "year": 2023,
+      "genre": "приключения",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5297246.jpg"
+    },
+    {
+      "id": 5331929,
+      "title": "Галя, у нас отмена!",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5331929.jpg"
+    },
+    {
+      "id": 5368759,
+      "title": "Мы не дети",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5368759.jpg"
+    },
+    {
+      "id": 5497062,
+      "title": "Наше тело",
+      "type": "tv",
+      "year": 2023,
+      "genre": "мультфильм",
+      "rating": 8.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5497062.jpg"
+    },
+    {
+      "id": 5315058,
+      "title": "История дворца Куньнин",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5315058.jpg"
+    },
+    {
+      "id": 5253206,
+      "title": "Метод уборщицы",
+      "type": "tv",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5253206.jpg"
+    },
+    {
+      "id": 5255607,
+      "title": "СуперИвановы",
+      "type": "tv",
+      "year": 2023,
+      "genre": "детектив",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5255607.jpg"
+    },
+    {
+      "id": 5233582,
+      "title": "Царская прививка",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5233582.jpg"
+    },
+    {
+      "id": 4662768,
+      "title": "Операция «Престол»",
+      "type": "tv",
+      "year": 2023,
+      "genre": "детектив",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4662768.jpg"
+    },
+    {
+      "id": 5308105,
+      "title": "Звездное дитя",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5308105.jpg"
+    },
+    {
+      "id": 5320048,
+      "title": "Артист с большой дороги",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5320048.jpg"
+    },
+    {
+      "id": 5148826,
+      "title": "Кибер Иван",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5148826.jpg"
+    },
+    {
+      "id": 5396315,
+      "title": "Мой демон",
+      "type": "tv",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5396315.jpg"
+    },
+    {
+      "id": 5433800,
+      "title": "Только ради любви",
+      "type": "tv",
+      "year": 2023,
+      "genre": "мелодрама",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5433800.jpg"
+    },
+    {
+      "id": 5152576,
+      "title": "Меня зовут Фарах",
+      "type": "tv",
+      "year": 2023,
+      "genre": "триллер",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5152576.jpg"
+    },
+    {
+      "id": 5119846,
+      "title": "Кеша должен умереть",
+      "type": "tv",
+      "year": 2023,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5119846.jpg"
+    },
+    {
+      "id": 5320266,
+      "title": "Мендельсон",
+      "type": "tv",
+      "year": 2023,
+      "genre": "комедия",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5320266.jpg"
+    },
+    {
+      "id": 5401054,
+      "title": "Время «Спартака»",
+      "type": "tv",
+      "year": 2023,
+      "genre": "спорт",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5401054.jpg"
     }
   ],
-  "expansionCursor": 4
+  "expansionCursor": 8
 }
