@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:54:38.175323+00:00",
+  "updated": "2026-12-17T03:52:58.109764+00:00",
   "items": [
     {
       "id": 535341,
@@ -2515,7 +2515,27 @@
       "countries": [
         "Россия"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Сергей Гармаш",
+        "Ольга Кузьмина",
+        "Полина Максимова",
+        "Фёдор Добронравов",
+        "Сергей Лавыгин",
+        "Елена Яковлева",
+        "Дмитрий Лысенков",
+        "Софья Зайка",
+        "Илья Кондратенко",
+        "Ева Смирнова",
+        "Жаннат Керимбаев",
+        "Наталья Щукина"
+      ],
+      "directors": [
+        "Дмитрий Дьяченко"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 930878,
@@ -2530,7 +2550,27 @@
       "countries": [
         "Россия"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Александр Петров",
+        "Виктор Добронравов",
+        "Ирина Старшенбаум",
+        "Винценц Кифер",
+        "Пётр Скворцов",
+        "Семён Трескунов",
+        "Антон Богданов",
+        "Василий Уриевский",
+        "Василий Буткевич",
+        "Ярослав Штефан",
+        "Кирилл Лопаткин",
+        "Полина Волкова"
+      ],
+      "directors": [
+        "Алексей Сидоров"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 111543,
@@ -2546,7 +2586,27 @@
         "США",
         "Великобритания"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Кристиан Бэйл",
+        "Хит Леджер",
+        "Аарон Экхарт",
+        "Мэгги Джилленхол",
+        "Гари Олдман",
+        "Майкл Кейн",
+        "Морган Фриман",
+        "Чинь Хань",
+        "Нестор Карбонелл",
+        "Эрик Робертс",
+        "Ричи Костер",
+        "Моник Кёрнен"
+      ],
+      "directors": [
+        "Кристофер Нолан"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 301,
@@ -2562,7 +2622,28 @@
         "США",
         "Австралия"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Киану Ривз",
+        "Лоренс Фишбёрн",
+        "Кэрри-Энн Мосс",
+        "Хьюго Уивинг",
+        "Глория Фостер",
+        "Джо Пантольяно",
+        "Маркус Чонг",
+        "Джулиан Араханга",
+        "Мэтт Доран",
+        "Белинда МакКлори",
+        "Энтони Рэй Паркер",
+        "Пол Годдард"
+      ],
+      "directors": [
+        "Лана Вачовски",
+        "Лилли Вачовски"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 679486,
@@ -2578,7 +2659,28 @@
         "США",
         "Мексика"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Энтони Гонсалес",
+        "Гаэль Гарсиа Берналь",
+        "Бенджамин Брэтт",
+        "Аланна Юбак",
+        "Рене Виктор",
+        "Хайме Камиль",
+        "Альфонсо Арау",
+        "Херберт Сигенса",
+        "Габриэль Иглесиас",
+        "Ломбардо Бойяр",
+        "Ана Офелиа Мургия",
+        "Наталия Кордова-Бакли"
+      ],
+      "directors": [
+        "Ли Анкрич",
+        "Эдриан Молина"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 5450038,
@@ -2594,7 +2696,27 @@
         "США",
         "Великобритания"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Джейсон Стэйтем",
+        "Максимилиан Осински",
+        "Мераб Нинидзе",
+        "Чиди Аджуфо",
+        "Кокей Фалкоу",
+        "Эммет Джей Скэнлэн",
+        "Ив Мауро",
+        "Джейсон Флеминг",
+        "Дэвид Харбор",
+        "Майкл Пенья",
+        "Арианна Ривас",
+        "Ноэми Гонсалес"
+      ],
+      "directors": [
+        "Дэвид Эйр"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 689066,
@@ -2610,7 +2732,27 @@
         "США",
         "Великобритания"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Крис Пратт",
+        "Зои Салдана",
+        "Дэйв Батиста",
+        "Брэдли Купер",
+        "Вин Дизель",
+        "Ли Пейс",
+        "Майкл Рукер",
+        "Карен Гиллан",
+        "Гленн Клоуз",
+        "Джимон Хонсу",
+        "Джон Си Райли",
+        "Бенисио Дель Торо"
+      ],
+      "directors": [
+        "Джеймс Ганн"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 601564,
@@ -2625,7 +2767,32 @@
       "countries": [
         "Россия"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Данила Козловский",
+        "Олег Меньшиков",
+        "Светлана Иванова",
+        "Владимир Меньшов",
+        "Александр Лобанов",
+        "Сергей Генкин",
+        "Роман Мадянов",
+        "Александр Яковлев",
+        "Алехандра Грепи",
+        "Борис Щербаков",
+        "Дарья Екамасова",
+        "Хавьер Альсина"
+      ],
+      "directors": [
+        "Николай Лебедев"
+      ],
+      "castChecked": true,
+      "videos": [
+        {
+          "name": "Музыкальный клип",
+          "url": "https://www.youtube.com/v/eyeVQ7_kZ_s"
+        }
+      ],
+      "videosChecked": true
     },
     {
       "id": 1109271,
@@ -2640,7 +2807,27 @@
       "countries": [
         "Россия"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Тихон Жизневский",
+        "Любовь Аксёнова",
+        "Алексей Маклаков",
+        "Александр Сетейкин",
+        "Сергей Горошко",
+        "Дмитрий Чеботарёв",
+        "Михаил Евланов",
+        "Юрий Насонов",
+        "Олег Чугунов",
+        "Антон Богданов",
+        "Михаил Новиков",
+        "Александр Какуев"
+      ],
+      "directors": [
+        "Олег Трофим"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 692861,
@@ -2655,7 +2842,27 @@
       "countries": [
         "США"
       ],
-      "detailsChecked": true
+      "detailsChecked": true,
+      "cast": [
+        "Бен Аффлек",
+        "Розамунд Пайк",
+        "Нил Патрик Харрис",
+        "Тайлер Перри",
+        "Кэрри Кун",
+        "Ким Диккенс",
+        "Патрик Фьюджит",
+        "Дэвид Кленнон",
+        "Лиза Бейнс",
+        "Мисси Пайл",
+        "Эмили Ратаковски",
+        "Кейси Уилсон"
+      ],
+      "directors": [
+        "Дэвид Финчер"
+      ],
+      "castChecked": true,
+      "videos": [],
+      "videosChecked": true
     },
     {
       "id": 5427621,
@@ -3884,7 +4091,13 @@
       "year": 2008,
       "genre": "комедия",
       "rating": 8.0,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/424970.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/424970.jpg",
+      "description": "Обычная современная девочка Женя изучает английский, разбирается в мобильных и компьютерах, а когда вырастет, хочет стать президентом страны или его женой. И вот, ее родители едут отдыхать в Италию, и оставляют Женю под присмотром бабушек и дедушек. Но в результате телефонной путаницы присмотреть за ребенком приезжают два комплекта бабушек и дедушек - и родители мамы Маши (типичные сельские жители), и родители папы Максима (напротив, типичные городские). \n\nМежду сватами начинается борьба за внучку. Каждая пара пытается перетянуть Женю на свою сторону всеми доступными способами: балует, задаривает, задабривает, закармливает, зацеловывает и прочие «за-». Вместе с внучкой сваты успевают пережить массу приключений и проникаются друг к другу симпатией. Но перед самым приездом родителей Женя неожиданно пропадает.",
+      "duration": null,
+      "countries": [
+        "Украина"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 178710,
@@ -3893,7 +4106,13 @@
       "year": 2004,
       "genre": "драма",
       "rating": 8.8,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/178710.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/178710.jpg",
+      "description": "Сериал рассказывает о команде врачей, которые должны правильно поставить диагноз пациенту и спасти его. Возглавляет команду доктор Грегори Хаус, который ходит с тростью после того, как его мышечный инфаркт в правой ноге слишком поздно правильно диагностировали. Как врач Хаус просто гений, но сам не отличается проникновенностью в общении с больными и с удовольствием избегает их, если только есть возможность. Он сам всё время проводит в борьбе с собственной болью, а трость в его руке только подчеркивает его жесткую, ядовитую манеру общения. Порой его поведение можно назвать почти бесчеловечным, и при этом он прекрасный врач, обладающий нетипичным умом и безупречным инстинктом, что снискало ему глубокое уважение. Будучи инфекционистом, он ещё и замечательный диагност, который любит разгадывать медицинские загадки, чтобы спасти кому-то жизнь. Если бы все было по его воле, то Хаус лечил бы больных не выходя из своего кабинета.",
+      "duration": null,
+      "countries": [
+        "США"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 1322389,
@@ -3902,7 +4121,13 @@
       "year": 2020,
       "genre": "драма",
       "rating": 7.4,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1322389.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1322389.jpg",
+      "description": "Отечественные учёные создали андроида-полицейского. Идеальная во всех отношениях капитан Анна Николаевна Королькевич отправляется служить в провинциальный город, чтобы увидеть реальную жизнь и стать похожей на человека. Коллеги думают, что Анна Николаевна — дочь замминистра, и ничто не предвещает беды, пока очеловечивание не заходит слишком далеко.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 5088599,
@@ -3911,7 +4136,13 @@
       "year": 2022,
       "genre": "детектив",
       "rating": 8.6,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5088599.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5088599.jpg",
+      "description": "Диму Васильева, сына генерала КГБ Ростовского, готовят к престижной и опасной работе за границей. Однако после случайной провинности его отправляют в Ленинград, где он сталкивается с рутиной службы в виде слежки за иностранными гражданами и в какой-то момент начинает сомневаться в том, правильно ли он выбрал свой путь. Паша Иванов — дембель-пограничник. Обезвредив опасную банду, грабившую сберкассы, он получает приглашение на службу в КГБ Ленинграда и начинает заниматься личной охраной первых лиц города. Володя Наумов после окончания курсов КГБ едет в город на Неве за любимой, которая получила распределение на «Ленфильм». Там его ждет работа по предотвращению идеологических диверсий и терактов.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 5364334,
@@ -3920,7 +4151,13 @@
       "year": 2024,
       "genre": "драма",
       "rating": 7.9,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5364334.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5364334.jpg",
+      "description": "СССР, конец 1970-х. Сын функционера Игорь Зорин попадает в оргкомитет Олимпиады-80, где будет работать под начальством строгой и принципиальной Ирины Светловой. Им предстоит столкнуться со всеми сложностями организации масштабного спортивного события и оказаться свидетелями не только Олимпийских, но и политических игр.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 1236393,
@@ -3929,7 +4166,13 @@
       "year": 2019,
       "genre": "криминал",
       "rating": 8.6,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1236393.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1236393.jpg",
+      "description": "Мелкий воришка Винни и его друзья живут в английской глубинке и ежедневно промышляют нелегальными делами, приносящими небольшой доход. Все меняется, когда компания переходит дорогу местному криминальному авторитету.",
+      "duration": null,
+      "countries": [
+        "Великобритания"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 6056265,
@@ -3938,7 +4181,13 @@
       "year": 2026,
       "genre": "драма",
       "rating": 8.5,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6056265.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6056265.jpg",
+      "description": "Древняя Русь, XII век, период жестокой междоусобной борьбы князей из рода Рюриковичей. Молодой княжич Андрей Боголюбский, сын Юрия Долгорукого и внук Владимира Мономаха, возвращается домой из Византии, где провел несколько лет. Его мечта — княжить в своей родной Суздальской земле, превращая ее в новый процветающий центр всей Руси. Однако властный отец Андрея, опытный Юрий Долгорукий видит в своем сыне всего лишь покорного исполнителя своей воли, и наследник великокняжеского престола решается на бунт — объявляет себя самостоятельным владетелем. Поначалу все его замыслы быстро воплощаются в жизнь: приглашенные из Византии и Европы зодчие строят в Суздальском княжестве белокаменные церкви, крепости и даже целые новые города, укрепляется православие и расцветает торговля. Но, став самым могущественным правителем Руси, князь Андрей наживает столь же могущественных врагов, которые сплетают вокруг него паутину предательства, заговоров и интриг.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 5267249,
@@ -3947,7 +4196,13 @@
       "year": 2024,
       "genre": "драма",
       "rating": 8.1,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5267249.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5267249.jpg",
+      "description": "После смерти Алексея Градова, владельца крупного строительного холдинга, его наследники вступают в борьбу за миллиардное состояние с бывшим чиновником и бизнес-партнером покойного. Со стороны семьи войну возглавляет Градов-старший — патриарх семьи, основавший фамильный бизнес в 90-е, но отошедший от дел. В союзники он берёт финансиста и стратега компании Надежду, которая была не только коллегой, но и любовницей его сына. Кроме передела активов Градовы — жёны, дети, внуки — заняты выявлением старых обид и накопившихся друг к другу претензий. У них есть всё — деньги, власть, связи, статус. Но этого им мало. В погоне за наследством они готовы разорвать не только врагов семьи, но и друг друга.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 1044102,
@@ -3956,7 +4211,13 @@
       "year": 2017,
       "genre": "комедия",
       "rating": 7.8,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1044102.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1044102.jpg",
+      "description": "Две семьи Ивановых узнают, что 16 лет назад их детей перепутали в роддоме. Как быть, если любимый сын на самом деле не родной, а твою кровиночку воспитывают чужие люди? Ещё и в роскоши, которая тебе даже не снилась. И как он примет своих новых, но уж больно бедных родственников?",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 1301710,
@@ -3965,7 +4226,13 @@
       "year": 2021,
       "genre": "триллер",
       "rating": 7.7,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1301710.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1301710.jpg",
+      "description": "Сон Ги-хун уже немолод, разведён, по уши погряз в долгах и сидит на шее у старенькой матери. Даже выигранные на скачках деньги в его руках долго не задерживаются, и однажды он встречает в метро загадочного незнакомца, который сначала предлагает сыграть в детскую игру, а затем вручает Ги-хуну немалую сумму и визитку. Но радость мужчины сменяется отчаянием, когда он узнаёт, что бывшая жена с новым мужем собираются увезти его дочь в Америку. Он звонит по номеру с визитки и становится последним участником тайных игр на выживание с призом в 40 миллионов долларов. Среди товарищей по несчастью оказываются его друг детства — прогоревший финансист, бандит, смертельно больной старик, северокорейская перебежчица, иммигрант из Пакистана и многие другие отчаянно нуждающиеся в деньгах.",
+      "duration": null,
+      "countries": [
+        "Корея Южная"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 5319850,
@@ -3974,7 +4241,13 @@
       "year": 2024,
       "genre": "приключения",
       "rating": 8.5,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5319850.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5319850.jpg",
+      "description": "У Ивана, которому как раз исполнилось 50, две дочери: старшая, богатырка Марья, и младшая, начинающая колдунья Софья. Все в Белогорье идет своим чередом, но визит колдуна Северина, которому привиделось страшное бедствие, вносит смуту в размеренную жизнь волшебников. Чтобы спасти и Белогорье, и жизнь собственного отца, Софье придется отправиться в Москву прошлого, где все еще живет молодой и ни о чем не подозревающий Иван, а Марье — сразиться со злом в самом городе.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 4639604,
@@ -3983,7 +4256,13 @@
       "year": 2022,
       "genre": "драма",
       "rating": 8.1,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4639604.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4639604.jpg",
+      "description": "Ольга Лебедева владеет сетью автопарков, не любит рисковать, самостоятельно решает свои проблемы и продумывает все на шаг вперед. Стабильность в ее жизни рушится, когда она покупает заброшенный пионерский лагерь, территория которого, как оказалось, богата минеральными водами. Завладеть возросшей в цене землей хочет Галямин, известный преступным прошлым. Чтобы отстоять свои принципы, Ольге придется рискнуть всем и довериться случайным сторонникам — бывшему подельнику Галямина по кличке Борец и полицейскому в отставке Семенову.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 5320050,
@@ -3992,7 +4271,13 @@
       "year": 2023,
       "genre": "комедия",
       "rating": 7.8,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5320050.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5320050.jpg",
+      "description": "Грузчик Николай в строительном магазине роняет тяжёлые коробки на клиентку Наталью. После инцидента у девушки остаётся небольшая шишка, но её мать Тамара Игоревна всё равно хочет засудить магазин. Ведь в этот день Николай успел насолить и ей, и её супругу, генералу Сергею Геннадьевичу. Теперь парню грозит не только потеря работы, но и временного жилья — небольшой каморки на складе. Есть лишь один способ всё исправить — договориться с матерью пострадавшей. Тогда у бедолаги рождается «гениальный план» спасения: приударить за Натальей.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 306084,
@@ -4001,7 +4286,13 @@
       "year": 2007,
       "genre": "мелодрама",
       "rating": 8.6,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/306084.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/306084.jpg",
+      "description": "Два блестящих физика Леонард и Шелдон — великие умы, которые понимают, как устроена вселенная. Но их гениальность ничуть не помогает им общаться с людьми, особенно с женщинами. Всё начинает меняться, когда напротив них поселяется красавица Пенни. \nСтоит также отметить пару странных друзей этих физиков: Воловиц который любит употреблять фразы на разных языках, включая русский, а Раджеш Кутраппали теряет дар речи при виде женщин.",
+      "duration": null,
+      "countries": [
+        "США"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 8467504,
@@ -4010,7 +4301,13 @@
       "year": 2026,
       "genre": "комедия",
       "rating": 7.7,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8467504.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8467504.jpg",
+      "description": "Воронеж, начало 2000-х. В трёхкомнатной квартире живет 35-летняя Даша — импульсивная и ироничная сотрудница химзавода. У нее только начинают складываться отношения с начальником завода — Романом, как бывший муж Дима говорит, что исправился и хочет вернуть ее и дочь-подростка — Таню. Так же в трёшку после пожара в деревне переезжают младшая сестра Лена с мужем Серёгой и двумя детьми. Плюс здесь же живут родители Даши и Лены. В итоге под одной крышей оказывается девять человек.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 1108411,
@@ -4019,7 +4316,13 @@
       "year": 2018,
       "genre": "детектив",
       "rating": 8.4,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1108411.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1108411.jpg",
+      "description": "Москва, 1956 год. Четыре женщины, которых связывает военное прошлое — работа в спецотделе ГРУ — сходятся вновь, чтобы вести расследования и помогать следственным органам в особо запутанных делах. Обладая феноменальными аналитическими способностями, Ирина, Анна, Софья и Катерина, рискуя собой, а также благополучием собственных семей, ловят преступников, которые угрожают жизни простых людей и всей стране в целом.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 1178445,
@@ -4028,7 +4331,13 @@
       "year": 2019,
       "genre": "драма",
       "rating": 7.5,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1178445.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1178445.jpg",
+      "description": "17-летняя Ру Беннетт возвращается домой после лечения в реабилитационной клинике. Не имея ни малейшего желания завязывать с наркотиками, она немедленно берётся за старое. На вечеринке Ру обращает внимание на недавно приехавшую в их пригород ровесницу Джулс, и это знакомство становится началом большой дружбы.",
+      "duration": null,
+      "countries": [
+        "США"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 405734,
@@ -4037,7 +4346,13 @@
       "year": 2006,
       "genre": "приключения",
       "rating": 5.0,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/405734.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/405734.jpg",
+      "description": "Приключения Лунтика, маленького пушистого существа, родившегося на Луне и свалившегося на Землю.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 5285427,
@@ -4046,7 +4361,13 @@
       "year": 2023,
       "genre": "криминал",
       "rating": 7.7,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5285427.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5285427.jpg",
+      "description": "Четыре бандита в конце девяностых приезжают выбивать из должника деньги, но случайно попадают в криокамеру и оказываются в 2022 году. Фил, Чак, Вжик и Масса не сразу понимают, что за это время Москва радикально изменилась, их стиль жизни сильно устарел, а у людей вокруг появилось много незнакомых устройств и странных привычек. Хуже всего то, что их близкие стали старше, и теперь кому-то придется заново строить отношения с сыном, ставшим его ровесником, а кому-то — завоевывать сердце уже сильно повзрослевшей подруги. Теперь четверка друзей должна найти себя в новом непонятном мире и отомстить бывшему боссу, который и отправил их в криокамеру.",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 732568,
@@ -4055,7 +4376,13 @@
       "year": 2013,
       "genre": "драма",
       "rating": 7.8,
-      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/732568.jpg"
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/732568.jpg",
+      "description": "«Медведи» никогда не были лидерами своей лиги. Но теперь все будет по-другому — за команду берется новый тренер Сергей Макеев. Когда-то он блеснул в НХЛ, но после травмы завершил карьеру игрока. Перед новоиспеченным тренером стоит невыполнимая задача — выиграть чемпионат и превратить команду любителей в настоящих профи. Но вот только как это сделать, ведь у его игроков в их 15-17 лет есть еще так много интересных дел. Да и в клубе не все рады приходу слишком активного новичка…",
+      "duration": null,
+      "countries": [
+        "Россия"
+      ],
+      "detailsChecked": true
     },
     {
       "id": 1044004,
@@ -28320,7 +28647,3265 @@
       "genre": "мелодрама",
       "rating": 7.7,
       "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/904805.jpg"
+    },
+    {
+      "id": 818981,
+      "title": "Реальные упыри",
+      "type": "movie",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/818981.jpg"
+    },
+    {
+      "id": 760326,
+      "title": "Люси",
+      "type": "movie",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/760326.jpg"
+    },
+    {
+      "id": 496849,
+      "title": "Малефисента",
+      "type": "movie",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/496849.jpg"
+    },
+    {
+      "id": 694633,
+      "title": "Хоббит: Битва пяти воинств",
+      "type": "movie",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/694633.jpg"
+    },
+    {
+      "id": 196707,
+      "title": "Великий уравнитель",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/196707.jpg"
+    },
+    {
+      "id": 575613,
+      "title": "Бегущий в лабиринте",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/575613.jpg"
+    },
+    {
+      "id": 463897,
+      "title": "Приключения Паддингтона",
+      "type": "movie",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/463897.jpg"
+    },
+    {
+      "id": 676266,
+      "title": "Первый мститель: Другая война",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/676266.jpg"
+    },
+    {
+      "id": 795847,
+      "title": "Кухня в Париже",
+      "type": "movie",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/795847.jpg"
+    },
+    {
+      "id": 661911,
+      "title": "Голодные игры: Сойка-пересмешница. Часть I",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/661911.jpg"
+    },
+    {
+      "id": 693126,
+      "title": "Город героев",
+      "type": "movie",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/693126.jpg"
+    },
+    {
+      "id": 740644,
+      "title": "Ярость",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/740644.jpg"
+    },
+    {
+      "id": 572035,
+      "title": "Обитель проклятых",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/572035.jpg"
+    },
+    {
+      "id": 512883,
+      "title": "Как приручить дракона 2",
+      "type": "movie",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/512883.jpg"
+    },
+    {
+      "id": 597687,
+      "title": "Люди Икс: Дни минувшего будущего",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/597687.jpg"
+    },
+    {
+      "id": 602409,
+      "title": "Новый Человек-паук: Высокое напряжение",
+      "type": "movie",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/602409.jpg"
+    },
+    {
+      "id": 512784,
+      "title": "С любовью, Рози",
+      "type": "movie",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/512784.jpg"
+    },
+    {
+      "id": 680824,
+      "title": "Фокус",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/680824.jpg"
+    },
+    {
+      "id": 588672,
+      "title": "Судья",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/588672.jpg"
+    },
+    {
+      "id": 705356,
+      "title": "Левиафан",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/705356.jpg"
+    },
+    {
+      "id": 722827,
+      "title": "Бёрдмэн",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/722827.jpg"
+    },
+    {
+      "id": 770973,
+      "title": "Вселенная Стивена Хокинга",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/770973.jpg"
+    },
+    {
+      "id": 395057,
+      "title": "Дракула",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/395057.jpg"
+    },
+    {
+      "id": 651857,
+      "title": "Трансформеры: Эпоха истребления",
+      "type": "movie",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 6.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/651857.jpg"
+    },
+    {
+      "id": 775727,
+      "title": "Дикие истории",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/775727.jpg"
+    },
+    {
+      "id": 724703,
+      "title": "Виноваты звезды",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/724703.jpg"
+    },
+    {
+      "id": 761933,
+      "title": "Я – начало",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/761933.jpg"
+    },
+    {
+      "id": 461206,
+      "title": "Черепашки-ниндзя",
+      "type": "movie",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 6.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/461206.jpg"
+    },
+    {
+      "id": 801924,
+      "title": "Сапожник",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/801924.jpg"
+    },
+    {
+      "id": 606826,
+      "title": "Воздушный маршал",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/606826.jpg"
+    },
+    {
+      "id": 779602,
+      "title": "Кто я",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/779602.jpg"
+    },
+    {
+      "id": 463070,
+      "title": "Экстрасенсы",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/463070.jpg"
+    },
+    {
+      "id": 759558,
+      "title": "Магия лунного света",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/759558.jpg"
+    },
+    {
+      "id": 665315,
+      "title": "Другая женщина",
+      "type": "movie",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/665315.jpg"
+    },
+    {
+      "id": 596001,
+      "title": "Ной",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/596001.jpg"
+    },
+    {
+      "id": 197532,
+      "title": "Из машины",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/197532.jpg"
+    },
+    {
+      "id": 683919,
+      "title": "Снайпер",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/683919.jpg"
+    },
+    {
+      "id": 614227,
+      "title": "Игрок",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/614227.jpg"
+    },
+    {
+      "id": 672899,
+      "title": "Мачо и ботан 2",
+      "type": "movie",
+      "year": 2014,
+      "genre": "криминал",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/672899.jpg"
+    },
+    {
+      "id": 760763,
+      "title": "Повар на колесах",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/760763.jpg"
+    },
+    {
+      "id": 696813,
+      "title": "Неудержимые 3",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/696813.jpg"
+    },
+    {
+      "id": 777091,
+      "title": "Superнянь",
+      "type": "movie",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/777091.jpg"
+    },
+    {
+      "id": 596362,
+      "title": "Лучшее во мне",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/596362.jpg"
+    },
+    {
+      "id": 646674,
+      "title": "Планета обезьян: Революция",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/646674.jpg"
+    },
+    {
+      "id": 678975,
+      "title": "Need for Speed: Жажда скорости",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/678975.jpg"
+    },
+    {
+      "id": 714248,
+      "title": "Песнь моря",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/714248.jpg"
+    },
+    {
+      "id": 687670,
+      "title": "Превосходство",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/687670.jpg"
+    },
+    {
+      "id": 838926,
+      "title": "Кто там",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 5.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/838926.jpg"
+    },
+    {
+      "id": 804697,
+      "title": "Оно приходит за тобой",
+      "type": "movie",
+      "year": 2014,
+      "genre": "ужасы",
+      "rating": 6.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/804697.jpg"
+    },
+    {
+      "id": 484611,
+      "title": "Исход: Цари и боги",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/484611.jpg"
+    },
+    {
+      "id": 786018,
+      "title": "Бивень",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 5.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/786018.jpg"
+    },
+    {
+      "id": 681881,
+      "title": "Батальонъ",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/681881.jpg"
+    },
+    {
+      "id": 645087,
+      "title": "Тупой и еще тупее 2",
+      "type": "movie",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/645087.jpg"
+    },
+    {
+      "id": 770634,
+      "title": "Тронутые",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/770634.jpg"
+    },
+    {
+      "id": 842910,
+      "title": "Хранитель Луны",
+      "type": "movie",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/842910.jpg"
+    },
+    {
+      "id": 573869,
+      "title": "Большие глаза",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/573869.jpg"
+    },
+    {
+      "id": 103391,
+      "title": "Город грехов 2: Женщина, ради которой стоит убивать",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/103391.jpg"
+    },
+    {
+      "id": 797601,
+      "title": "Хакер",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/797601.jpg"
+    },
+    {
+      "id": 506444,
+      "title": "Путешествие Гектора в поисках счастья",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/506444.jpg"
+    },
+    {
+      "id": 798086,
+      "title": "Сомния",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/798086.jpg"
+    },
+    {
+      "id": 88078,
+      "title": "Посвященный",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/88078.jpg"
+    },
+    {
+      "id": 748663,
+      "title": "Безумная свадьба",
+      "type": "movie",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/748663.jpg"
+    },
+    {
+      "id": 260991,
+      "title": "Годзилла",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/260991.jpg"
+    },
+    {
+      "id": 416183,
+      "title": "РобоКоп",
+      "type": "movie",
+      "year": 2014,
+      "genre": "криминал",
+      "rating": 6.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/416183.jpg"
+    },
+    {
+      "id": 535429,
+      "title": "Академия вампиров",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 5.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/535429.jpg"
+    },
+    {
+      "id": 673428,
+      "title": "Дикая",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/673428.jpg"
+    },
+    {
+      "id": 811603,
+      "title": "Страшная воля богов",
+      "type": "movie",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/811603.jpg"
+    },
+    {
+      "id": 601933,
+      "title": "Территория",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/601933.jpg"
+    },
+    {
+      "id": 607608,
+      "title": "Пингвины Мадагаскара",
+      "type": "movie",
+      "year": 2014,
+      "genre": "криминал",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/607608.jpg"
+    },
+    {
+      "id": 674218,
+      "title": "Красавица и чудовище",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/674218.jpg"
+    },
+    {
+      "id": 808062,
+      "title": "Проклятие Аннабель",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/808062.jpg"
+    },
+    {
+      "id": 588839,
+      "title": "Помпеи",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 6.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/588839.jpg"
+    },
+    {
+      "id": 715319,
+      "title": "Ты не ты",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/715319.jpg"
+    },
+    {
+      "id": 471644,
+      "title": "ЛЕГО Фильм",
+      "type": "movie",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/471644.jpg"
+    },
+    {
+      "id": 770917,
+      "title": "Последняя смена",
+      "type": "movie",
+      "year": 2014,
+      "genre": "ужасы",
+      "rating": 5.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/770917.jpg"
+    },
+    {
+      "id": 229069,
+      "title": "Вий 3D",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 5.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/229069.jpg"
+    },
+    {
+      "id": 737543,
+      "title": "Ночь в музее: Секрет гробницы",
+      "type": "movie",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/737543.jpg"
+    },
+    {
+      "id": 596274,
+      "title": "Прогулка среди могил",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/596274.jpg"
+    },
+    {
+      "id": 734276,
+      "title": "Шаг вперёд: Всё или ничего",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/734276.jpg"
+    },
+    {
+      "id": 736209,
+      "title": "Ошибка времени",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/736209.jpg"
+    },
+    {
+      "id": 675216,
+      "title": "Бабадук",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 5.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/675216.jpg"
+    },
+    {
+      "id": 760469,
+      "title": "Типа копы",
+      "type": "movie",
+      "year": 2014,
+      "genre": "криминал",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/760469.jpg"
+    },
+    {
+      "id": 760565,
+      "title": "Смешанные",
+      "type": "movie",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/760565.jpg"
+    },
+    {
+      "id": 462525,
+      "title": "Серена",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/462525.jpg"
+    },
+    {
+      "id": 408396,
+      "title": "Седьмой сын",
+      "type": "movie",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/408396.jpg"
+    },
+    {
+      "id": 722886,
+      "title": "Миллион способов потерять голову",
+      "type": "movie",
+      "year": 2014,
+      "genre": "вестерн",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/722886.jpg"
+    },
+    {
+      "id": 666928,
+      "title": "Шальная карта",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 5.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/666928.jpg"
+    },
+    {
+      "id": 461958,
+      "title": "Геракл",
+      "type": "movie",
+      "year": 2014,
+      "genre": "боевик",
+      "rating": 6.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/461958.jpg"
+    },
+    {
+      "id": 577211,
+      "title": "Несломленный",
+      "type": "movie",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/577211.jpg"
+    },
+    {
+      "id": 712639,
+      "title": "Заложница 3",
+      "type": "movie",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/712639.jpg"
+    },
+    {
+      "id": 826743,
+      "title": "Тест на беременность",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/826743.jpg"
+    },
+    {
+      "id": 817506,
+      "title": "Флэш",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/817506.jpg"
+    },
+    {
+      "id": 780314,
+      "title": "Крёстный",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/780314.jpg"
+    },
+    {
+      "id": 843221,
+      "title": "Паразит: Учение о жизни",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/843221.jpg"
+    },
+    {
+      "id": 733493,
+      "title": "Сотня",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/733493.jpg"
+    },
+    {
+      "id": 803233,
+      "title": "Ленинград 46",
+      "type": "tv",
+      "year": 2014,
+      "genre": "криминал",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/803233.jpg"
+    },
+    {
+      "id": 723959,
+      "title": "Силиконовая долина",
+      "type": "tv",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/723959.jpg"
+    },
+    {
+      "id": 841914,
+      "title": "По ту сторону изгороди",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/841914.jpg"
+    },
+    {
+      "id": 804876,
+      "title": "Как избежать наказания за убийство",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/804876.jpg"
+    },
+    {
+      "id": 1112959,
+      "title": "Грузовичок Лева",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мультфильм",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1112959.jpg"
+    },
+    {
+      "id": 837646,
+      "title": "Екатерина",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/837646.jpg"
+    },
+    {
+      "id": 804748,
+      "title": "Готэм",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/804748.jpg"
+    },
+    {
+      "id": 838628,
+      "title": "До свидания, мальчики",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/838628.jpg"
+    },
+    {
+      "id": 841681,
+      "title": "Токийский гуль",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/841681.jpg"
+    },
+    {
+      "id": 768068,
+      "title": "Григорий Р.",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/768068.jpg"
+    },
+    {
+      "id": 818778,
+      "title": "Соник Бум",
+      "type": "tv",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/818778.jpg"
+    },
+    {
+      "id": 818883,
+      "title": "Бездомный Бог",
+      "type": "tv",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/818883.jpg"
+    },
+    {
+      "id": 764487,
+      "title": "Прощай, любимая...",
+      "type": "tv",
+      "year": 2014,
+      "genre": "криминал",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/764487.jpg"
+    },
+    {
+      "id": 838853,
+      "title": "Нет игры – нет жизни",
+      "type": "tv",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/838853.jpg"
+    },
+    {
+      "id": 869535,
+      "title": "Вспыш и чудо-машинки",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мультфильм",
+      "rating": 6.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/869535.jpg"
+    },
+    {
+      "id": 818708,
+      "title": "Больница Никербокер",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/818708.jpg"
+    },
+    {
+      "id": 842096,
+      "title": "С чего начинается Родина",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/842096.jpg"
+    },
+    {
+      "id": 1189947,
+      "title": "Говорящий Том и друзья",
+      "type": "tv",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 8.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1189947.jpg"
+    },
+    {
+      "id": 773928,
+      "title": "Седьмая руна",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/773928.jpg"
+    },
+    {
+      "id": 888109,
+      "title": "Хилер",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/888109.jpg"
+    },
+    {
+      "id": 733436,
+      "title": "Анжелика",
+      "type": "tv",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/733436.jpg"
+    },
+    {
+      "id": 840972,
+      "title": "Эхо террора",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/840972.jpg"
+    },
+    {
+      "id": 818284,
+      "title": "Чужестранка",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/818284.jpg"
+    },
+    {
+      "id": 839686,
+      "title": "Инквизитор",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/839686.jpg"
+    },
+    {
+      "id": 838262,
+      "title": "Палач",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/838262.jpg"
+    },
+    {
+      "id": 880719,
+      "title": "Воскресший Эртугрул",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/880719.jpg"
+    },
+    {
+      "id": 880716,
+      "title": "Дело чести",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/880716.jpg"
+    },
+    {
+      "id": 782994,
+      "title": "Страшные сказки",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/782994.jpg"
+    },
+    {
+      "id": 839711,
+      "title": "Сладкая жизнь",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/839711.jpg"
+    },
+    {
+      "id": 842497,
+      "title": "Однажды в России",
+      "type": "tv",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/842497.jpg"
+    },
+    {
+      "id": 4420305,
+      "title": "Говорящий Том: Минимульты",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мультфильм",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4420305.jpg"
+    },
+    {
+      "id": 840762,
+      "title": "Отмена всех ограничений",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/840762.jpg"
+    },
+    {
+      "id": 818185,
+      "title": "Конь БоДжек",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/818185.jpg"
+    },
+    {
+      "id": 843778,
+      "title": "Пиноккио",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/843778.jpg"
+    },
+    {
+      "id": 840073,
+      "title": "Волейбол!!",
+      "type": "tv",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/840073.jpg"
+    },
+    {
+      "id": 761875,
+      "title": "Корабль",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 6.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/761875.jpg"
+    },
+    {
+      "id": 820540,
+      "title": "Гоморра",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/820540.jpg"
+    },
+    {
+      "id": 737843,
+      "title": "Штамм",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/737843.jpg"
+    },
+    {
+      "id": 803363,
+      "title": "Босх",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/803363.jpg"
+    },
+    {
+      "id": 714095,
+      "title": "Черные паруса",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/714095.jpg"
+    },
+    {
+      "id": 730033,
+      "title": "Гетеры майора Соколова",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/730033.jpg"
+    },
+    {
+      "id": 842168,
+      "title": "Черная река",
+      "type": "tv",
+      "year": 2014,
+      "genre": "детектив",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/842168.jpg"
+    },
+    {
+      "id": 5119550,
+      "title": "Карбот",
+      "type": "tv",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5119550.jpg"
+    },
+    {
+      "id": 822704,
+      "title": "Константин",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/822704.jpg"
+    },
+    {
+      "id": 991726,
+      "title": "Поросёнок",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мультфильм",
+      "rating": 8.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/991726.jpg"
+    },
+    {
+      "id": 846894,
+      "title": "Верни мою любовь",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/846894.jpg"
+    },
+    {
+      "id": 837755,
+      "title": "Такая работа",
+      "type": "tv",
+      "year": 2014,
+      "genre": "детектив",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/837755.jpg"
+    },
+    {
+      "id": 842934,
+      "title": "Котики, вперёд!",
+      "type": "tv",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/842934.jpg"
+    },
+    {
+      "id": 806717,
+      "title": "Волчье солнце",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/806717.jpg"
+    },
+    {
+      "id": 821526,
+      "title": "Курт Сеит и Александра",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/821526.jpg"
+    },
+    {
+      "id": 817945,
+      "title": "Виктор Рос",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/817945.jpg"
+    },
+    {
+      "id": 1387118,
+      "title": "Герои большого города",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мультфильм",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1387118.jpg"
+    },
+    {
+      "id": 841026,
+      "title": "Убийца Акамэ!",
+      "type": "tv",
+      "year": 2014,
+      "genre": "боевик",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/841026.jpg"
+    },
+    {
+      "id": 841477,
+      "title": "Обречён любить тебя",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/841477.jpg"
+    },
+    {
+      "id": 826050,
+      "title": "Скорпион",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/826050.jpg"
+    },
+    {
+      "id": 843954,
+      "title": "Семь смертных грехов",
+      "type": "tv",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/843954.jpg"
+    },
+    {
+      "id": 841677,
+      "title": "Под венец без свиданий",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/841677.jpg"
+    },
+    {
+      "id": 952934,
+      "title": "Египтус",
+      "type": "tv",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/952934.jpg"
+    },
+    {
+      "id": 769237,
+      "title": "Охотники за головами",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/769237.jpg"
+    },
+    {
+      "id": 713978,
+      "title": "Балабол",
+      "type": "tv",
+      "year": 2014,
+      "genre": "криминал",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/713978.jpg"
+    },
+    {
+      "id": 841713,
+      "title": "Ничего страшного, это любовь",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/841713.jpg"
+    },
+    {
+      "id": 861596,
+      "title": "Йона на заре",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/861596.jpg"
+    },
+    {
+      "id": 737589,
+      "title": "Оставленные",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/737589.jpg"
+    },
+    {
+      "id": 818897,
+      "title": "Врачи неотложки",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/818897.jpg"
+    },
+    {
+      "id": 837647,
+      "title": "Чудотворец",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/837647.jpg"
+    },
+    {
+      "id": 839902,
+      "title": "Библиотекари",
+      "type": "tv",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/839902.jpg"
+    },
+    {
+      "id": 1045783,
+      "title": "Минифорс",
+      "type": "tv",
+      "year": 2014,
+      "genre": "приключения",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1045783.jpg"
+    },
+    {
+      "id": 880658,
+      "title": "Слепая",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 4.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/880658.jpg"
+    },
+    {
+      "id": 840574,
+      "title": "Гранчестер",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/840574.jpg"
+    },
+    {
+      "id": 841371,
+      "title": "Нация Z",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/841371.jpg"
+    },
+    {
+      "id": 842114,
+      "title": "Меч. Сезон второй",
+      "type": "tv",
+      "year": 2014,
+      "genre": "криминал",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/842114.jpg"
+    },
+    {
+      "id": 839244,
+      "title": "Вы окружены",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/839244.jpg"
+    },
+    {
+      "id": 841093,
+      "title": "Семейный бизнес",
+      "type": "tv",
+      "year": 2014,
+      "genre": "комедия",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/841093.jpg"
+    },
+    {
+      "id": 840941,
+      "title": "Первая мировая",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/840941.jpg"
+    },
+    {
+      "id": 844039,
+      "title": "Чужой среди своих",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/844039.jpg"
+    },
+    {
+      "id": 842266,
+      "title": "Плохие парни",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/842266.jpg"
+    },
+    {
+      "id": 841858,
+      "title": "Красивая жизнь",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/841858.jpg"
+    },
+    {
+      "id": 803148,
+      "title": "Звёздные войны: Повстанцы",
+      "type": "tv",
+      "year": 2014,
+      "genre": "фантастика",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/803148.jpg"
+    },
+    {
+      "id": 838540,
+      "title": "Красные браслеты",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/838540.jpg"
+    },
+    {
+      "id": 807630,
+      "title": "Салем",
+      "type": "tv",
+      "year": 2014,
+      "genre": "триллер",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/807630.jpg"
+    },
+    {
+      "id": 843353,
+      "title": "Любовь против судьбы",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/843353.jpg"
+    },
+    {
+      "id": 846825,
+      "title": "Твоя апрельская ложь",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/846825.jpg"
+    },
+    {
+      "id": 737705,
+      "title": "Любовники",
+      "type": "tv",
+      "year": 2014,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/737705.jpg"
+    },
+    {
+      "id": 837757,
+      "title": "Коварная дамочка",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/837757.jpg"
+    },
+    {
+      "id": 842264,
+      "title": "Отель с секретом",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/842264.jpg"
+    },
+    {
+      "id": 804757,
+      "title": "Улыбка пересмешника",
+      "type": "tv",
+      "year": 2014,
+      "genre": "мелодрама",
+      "rating": 6.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/804757.jpg"
+    },
+    {
+      "id": 261636,
+      "title": "Война миров Z",
+      "type": "movie",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/261636.jpg"
+    },
+    {
+      "id": 470185,
+      "title": "Обливион",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/470185.jpg"
+    },
+    {
+      "id": 596125,
+      "title": "Гонка",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/596125.jpg"
+    },
+    {
+      "id": 467293,
+      "title": "Грязь",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/467293.jpg"
+    },
+    {
+      "id": 602373,
+      "title": "Голодные игры: И вспыхнет пламя",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/602373.jpg"
+    },
+    {
+      "id": 550910,
+      "title": "Гадкий я 2",
+      "type": "movie",
+      "year": 2013,
+      "genre": "криминал",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/550910.jpg"
+    },
+    {
+      "id": 463686,
+      "title": "План побега",
+      "type": "movie",
+      "year": 2013,
+      "genre": "боевик",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/463686.jpg"
+    },
+    {
+      "id": 582170,
+      "title": "Мы — Миллеры",
+      "type": "movie",
+      "year": 2013,
+      "genre": "криминал",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/582170.jpg"
+    },
+    {
+      "id": 595938,
+      "title": "Тор 2: Царство тьмы",
+      "type": "movie",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/595938.jpg"
+    },
+    {
+      "id": 6034,
+      "title": "Невероятная жизнь Уолтера Митти",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6034.jpg"
+    },
+    {
+      "id": 455194,
+      "title": "Пленницы",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/455194.jpg"
+    },
+    {
+      "id": 546915,
+      "title": "Тихоокеанский рубеж",
+      "type": "movie",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/546915.jpg"
+    },
+    {
+      "id": 577488,
+      "title": "Она",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/577488.jpg"
+    },
+    {
+      "id": 468994,
+      "title": "Заклятие",
+      "type": "movie",
+      "year": 2013,
+      "genre": "детектив",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/468994.jpg"
+    },
+    {
+      "id": 468466,
+      "title": "Гравитация",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/468466.jpg"
+    },
+    {
+      "id": 566283,
+      "title": "Сквозь снег",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/566283.jpg"
+    },
+    {
+      "id": 252667,
+      "title": "Человек из стали",
+      "type": "movie",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/252667.jpg"
+    },
+    {
+      "id": 468904,
+      "title": "Университет монстров",
+      "type": "movie",
+      "year": 2013,
+      "genre": "приключения",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/468904.jpg"
+    },
+    {
+      "id": 760815,
+      "title": "Стрингер",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/760815.jpg"
+    },
+    {
+      "id": 662596,
+      "title": "Бойфренд из будущего",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/662596.jpg"
+    },
+    {
+      "id": 432725,
+      "title": "Муви 43",
+      "type": "movie",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 5.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/432725.jpg"
+    },
+    {
+      "id": 594736,
+      "title": "Форсаж 6",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/594736.jpg"
+    },
+    {
+      "id": 596227,
+      "title": "Кровью и потом: Анаболики",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/596227.jpg"
+    },
+    {
+      "id": 462454,
+      "title": "Призрачный патруль",
+      "type": "movie",
+      "year": 2013,
+      "genre": "детектив",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/462454.jpg"
+    },
+    {
+      "id": 487409,
+      "title": "Элизиум: Рай не на Земле",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/487409.jpg"
+    },
+    {
+      "id": 707217,
+      "title": "Иван Царевич и Серый Волк 2",
+      "type": "movie",
+      "year": 2013,
+      "genre": "приключения",
+      "rating": 5.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/707217.jpg"
+    },
+    {
+      "id": 484391,
+      "title": "Орудия смерти: Город костей",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/484391.jpg"
+    },
+    {
+      "id": 462356,
+      "title": "Уцелевший",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/462356.jpg"
+    },
+    {
+      "id": 683766,
+      "title": "Последний рубеж",
+      "type": "movie",
+      "year": 2013,
+      "genre": "криминал",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/683766.jpg"
+    },
+    {
+      "id": 462754,
+      "title": "Росомаха: Бессмертный",
+      "type": "movie",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/462754.jpg"
+    },
+    {
+      "id": 455165,
+      "title": "Стартрек: Возмездие",
+      "type": "movie",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/455165.jpg"
+    },
+    {
+      "id": 705162,
+      "title": "Околофутбола",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/705162.jpg"
+    },
+    {
+      "id": 468571,
+      "title": "Starперцы",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/468571.jpg"
+    },
+    {
+      "id": 198116,
+      "title": "Семейка Крудс",
+      "type": "movie",
+      "year": 2013,
+      "genre": "приключения",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/198116.jpg"
+    },
+    {
+      "id": 682669,
+      "title": "Малавита",
+      "type": "movie",
+      "year": 2013,
+      "genre": "криминал",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/682669.jpg"
+    },
+    {
+      "id": 674295,
+      "title": "Тревожный вызов",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/674295.jpg"
+    },
+    {
+      "id": 468196,
+      "title": "Сталинград",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/468196.jpg"
+    },
+    {
+      "id": 653696,
+      "title": "Географ глобус пропил",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/653696.jpg"
+    },
+    {
+      "id": 718558,
+      "title": "Горько!",
+      "type": "movie",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 5.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/718558.jpg"
+    },
+    {
+      "id": 557437,
+      "title": "Тихая гавань",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/557437.jpg"
+    },
+    {
+      "id": 635177,
+      "title": "Афера по-американски",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/635177.jpg"
+    },
+    {
+      "id": 577285,
+      "title": "После нашей эры",
+      "type": "movie",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/577285.jpg"
+    },
+    {
+      "id": 568687,
+      "title": "Игра Эндера",
+      "type": "movie",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/568687.jpg"
+    },
+    {
+      "id": 596208,
+      "title": "Хоть раз в жизни",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/596208.jpg"
+    },
+    {
+      "id": 680499,
+      "title": "Окулус",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/680499.jpg"
+    },
+    {
+      "id": 461981,
+      "title": "Одинокий рейнджер",
+      "type": "movie",
+      "year": 2013,
+      "genre": "приключения",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/461981.jpg"
+    },
+    {
+      "id": 586399,
+      "title": "Транс",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/586399.jpg"
+    },
+    {
+      "id": 730665,
+      "title": "Сад изящных слов",
+      "type": "movie",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/730665.jpg"
+    },
+    {
+      "id": 771978,
+      "title": "Зачётный препод",
+      "type": "movie",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/771978.jpg"
+    },
+    {
+      "id": 565819,
+      "title": "Выживут только любовники",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/565819.jpg"
+    },
+    {
+      "id": 484438,
+      "title": "Капитан Филлипс",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/484438.jpg"
+    },
+    {
+      "id": 738097,
+      "title": "Жизнь короля",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/738097.jpg"
+    },
+    {
+      "id": 461314,
+      "title": "47 ронинов",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/461314.jpg"
+    },
+    {
+      "id": 497077,
+      "title": "Тепло наших тел",
+      "type": "movie",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/497077.jpg"
+    },
+    {
+      "id": 661022,
+      "title": "Судная ночь",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/661022.jpg"
+    },
+    {
+      "id": 675498,
+      "title": "Майор",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/675498.jpg"
+    },
+    {
+      "id": 703187,
+      "title": "Восточный ветер",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/703187.jpg"
+    },
+    {
+      "id": 600847,
+      "title": "Мальчишник: Часть III",
+      "type": "movie",
+      "year": 2013,
+      "genre": "криминал",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/600847.jpg"
+    },
+    {
+      "id": 581952,
+      "title": "Лофт",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/581952.jpg"
+    },
+    {
+      "id": 673427,
+      "title": "Падение Олимпа",
+      "type": "movie",
+      "year": 2013,
+      "genre": "боевик",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/673427.jpg"
+    },
+    {
+      "id": 582159,
+      "title": "РЭД 2",
+      "type": "movie",
+      "year": 2013,
+      "genre": "боевик",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/582159.jpg"
+    },
+    {
+      "id": 682716,
+      "title": "Копы в юбках",
+      "type": "movie",
+      "year": 2013,
+      "genre": "криминал",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/682716.jpg"
+    },
+    {
+      "id": 679924,
+      "title": "Патруль времени",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/679924.jpg"
+    },
+    {
+      "id": 566387,
+      "title": "21 и больше",
+      "type": "movie",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/566387.jpg"
+    },
+    {
+      "id": 666935,
+      "title": "Кадры",
+      "type": "movie",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/666935.jpg"
+    },
+    {
+      "id": 568267,
+      "title": "Прежде чем я усну",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/568267.jpg"
+    },
+    {
+      "id": 464290,
+      "title": "Два ствола",
+      "type": "movie",
+      "year": 2013,
+      "genre": "криминал",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/464290.jpg"
+    },
+    {
+      "id": 666951,
+      "title": "Голгофа",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/666951.jpg"
+    },
+    {
+      "id": 669466,
+      "title": "Рейд 2",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/669466.jpg"
+    },
+    {
+      "id": 669260,
+      "title": "Нимфоманка: Часть 1",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/669260.jpg"
+    },
+    {
+      "id": 675565,
+      "title": "Жасмин",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/675565.jpg"
+    },
+    {
+      "id": 464446,
+      "title": "Дворецкий",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/464446.jpg"
+    },
+    {
+      "id": 605269,
+      "title": "Мама",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/605269.jpg"
+    },
+    {
+      "id": 780188,
+      "title": "Великое ограбление поезда",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/780188.jpg"
+    },
+    {
+      "id": 591789,
+      "title": "Философы: Урок выживания",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 5.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/591789.jpg"
+    },
+    {
+      "id": 673910,
+      "title": "Враг",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/673910.jpg"
+    },
+    {
+      "id": 506005,
+      "title": "Оз: Великий и Ужасный",
+      "type": "movie",
+      "year": 2013,
+      "genre": "приключения",
+      "rating": 6.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/506005.jpg"
+    },
+    {
+      "id": 667667,
+      "title": "Дом с паранормальными явлениями",
+      "type": "movie",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 5.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/667667.jpg"
+    },
+    {
+      "id": 648731,
+      "title": "Столетний старик, который вылез в окно и исчез",
+      "type": "movie",
+      "year": 2013,
+      "genre": "приключения",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/648731.jpg"
+    },
+    {
+      "id": 838049,
+      "title": "Саранча",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/838049.jpg"
+    },
+    {
+      "id": 677798,
+      "title": "Джобс: Империя соблазна",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/677798.jpg"
+    },
+    {
+      "id": 743392,
+      "title": "Молода и прекрасна",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/743392.jpg"
+    },
+    {
+      "id": 623744,
+      "title": "Побочный эффект",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/623744.jpg"
+    },
+    {
+      "id": 666804,
+      "title": "Астрал: Глава 2",
+      "type": "movie",
+      "year": 2013,
+      "genre": "ужасы",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/666804.jpg"
+    },
+    {
+      "id": 418839,
+      "title": "300 спартанцев: Расцвет империи",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/418839.jpg"
+    },
+    {
+      "id": 751952,
+      "title": "Кот Гром и заколдованный дом",
+      "type": "movie",
+      "year": 2013,
+      "genre": "мультфильм",
+      "rating": 6.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/751952.jpg"
+    },
+    {
+      "id": 693969,
+      "title": "Ветер крепчает",
+      "type": "movie",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/693969.jpg"
+    },
+    {
+      "id": 652659,
+      "title": "Ёлки 3",
+      "type": "movie",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/652659.jpg"
+    },
+    {
+      "id": 624156,
+      "title": "13 грехов",
+      "type": "movie",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/624156.jpg"
+    },
+    {
+      "id": 803896,
+      "title": "Крик совы",
+      "type": "tv",
+      "year": 2013,
+      "genre": "криминал",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/803896.jpg"
+    },
+    {
+      "id": 790343,
+      "title": "Щенячий патруль",
+      "type": "tv",
+      "year": 2013,
+      "genre": "приключения",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/790343.jpg"
+    },
+    {
+      "id": 630232,
+      "title": "СашаТаня",
+      "type": "tv",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 4.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/630232.jpg"
+    },
+    {
+      "id": 762203,
+      "title": "Древние",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/762203.jpg"
+    },
+    {
+      "id": 743975,
+      "title": "Романовы",
+      "type": "tv",
+      "year": 2013,
+      "genre": "история",
+      "rating": 8.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/743975.jpg"
+    },
+    {
+      "id": 696973,
+      "title": "Банши",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/696973.jpg"
+    },
+    {
+      "id": 756487,
+      "title": "Наследники",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/756487.jpg"
+    },
+    {
+      "id": 701593,
+      "title": "Шулер",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/701593.jpg"
+    },
+    {
+      "id": 808674,
+      "title": "Императрица Ки",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/808674.jpg"
+    },
+    {
+      "id": 574704,
+      "title": "Под куполом",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/574704.jpg"
+    },
+    {
+      "id": 581937,
+      "title": "Карточный домик",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/581937.jpg"
+    },
+    {
+      "id": 684449,
+      "title": "Нюхач",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/684449.jpg"
+    },
+    {
+      "id": 701756,
+      "title": "Агенты «Щ.И.Т.»",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/701756.jpg"
+    },
+    {
+      "id": 688270,
+      "title": "Сваты 6",
+      "type": "tv",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/688270.jpg"
+    },
+    {
+      "id": 790391,
+      "title": "В ожидании солнца",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/790391.jpg"
+    },
+    {
+      "id": 796705,
+      "title": "Долгий путь домой",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/796705.jpg"
+    },
+    {
+      "id": 893068,
+      "title": "Между нами, девочками",
+      "type": "tv",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/893068.jpg"
+    },
+    {
+      "id": 714102,
+      "title": "Бруклин 9-9",
+      "type": "tv",
+      "year": 2013,
+      "genre": "криминал",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/714102.jpg"
+    },
+    {
+      "id": 674019,
+      "title": "Крах",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/674019.jpg"
+    },
+    {
+      "id": 693415,
+      "title": "Истребители",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/693415.jpg"
+    },
+    {
+      "id": 745204,
+      "title": "ХБ",
+      "type": "tv",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 6.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/745204.jpg"
+    },
+    {
+      "id": 417715,
+      "title": "Шерлок Холмс",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/417715.jpg"
+    },
+    {
+      "id": 681995,
+      "title": "Красные горы",
+      "type": "tv",
+      "year": 2013,
+      "genre": "боевик",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/681995.jpg"
+    },
+    {
+      "id": 733435,
+      "title": "Последний из Магикян",
+      "type": "tv",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/733435.jpg"
+    },
+    {
+      "id": 797916,
+      "title": "Повелитель солнца",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/797916.jpg"
+    },
+    {
+      "id": 676525,
+      "title": "Хемлок Гроув",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/676525.jpg"
+    },
+    {
+      "id": 672861,
+      "title": "Мотель Бейтса",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/672861.jpg"
+    },
+    {
+      "id": 713333,
+      "title": "Оттепель",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/713333.jpg"
+    },
+    {
+      "id": 687362,
+      "title": "Пепел",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/687362.jpg"
+    },
+    {
+      "id": 796834,
+      "title": "Тайна",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/796834.jpg"
+    },
+    {
+      "id": 710853,
+      "title": "Сын отца народов",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/710853.jpg"
+    },
+    {
+      "id": 765093,
+      "title": "Я тебя слышу",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/765093.jpg"
+    },
+    {
+      "id": 736182,
+      "title": "Убийство на пляже",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/736182.jpg"
+    },
+    {
+      "id": 767164,
+      "title": "Оранжевый — хит сезона",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/767164.jpg"
+    },
+    {
+      "id": 809154,
+      "title": "Человек со звезды",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/809154.jpg"
+    },
+    {
+      "id": 741231,
+      "title": "Чёрный список",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/741231.jpg"
+    },
+    {
+      "id": 702759,
+      "title": "Второе дыхание",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/702759.jpg"
+    },
+    {
+      "id": 721650,
+      "title": "Убить Сталина",
+      "type": "tv",
+      "year": 2013,
+      "genre": "детектив",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/721650.jpg"
+    },
+    {
+      "id": 701584,
+      "title": "Бомба",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/701584.jpg"
+    },
+    {
+      "id": 842986,
+      "title": "Мистер Пиклз",
+      "type": "tv",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/842986.jpg"
+    },
+    {
+      "id": 692912,
+      "title": "Ловушка",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/692912.jpg"
+    },
+    {
+      "id": 761309,
+      "title": "Angry Birds. Сердитые птички",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мультфильм",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/761309.jpg"
+    },
+    {
+      "id": 721665,
+      "title": "Двойная жизнь",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/721665.jpg"
+    },
+    {
+      "id": 800353,
+      "title": "Королёк – птичка певчая",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/800353.jpg"
+    },
+    {
+      "id": 681879,
+      "title": "Петр Лещенко. Все, что было…",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/681879.jpg"
+    },
+    {
+      "id": 790336,
+      "title": "Вселенная Стивена",
+      "type": "tv",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/790336.jpg"
+    },
+    {
+      "id": 745220,
+      "title": "Книга семьи Гу",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/745220.jpg"
+    },
+    {
+      "id": 790322,
+      "title": "С приветом по планетам",
+      "type": "tv",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/790322.jpg"
+    },
+    {
+      "id": 733636,
+      "title": "Почти человек",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/733636.jpg"
+    },
+    {
+      "id": 965830,
+      "title": "Новая жизнь",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/965830.jpg"
+    },
+    {
+      "id": 736157,
+      "title": "Братья по обмену",
+      "type": "tv",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/736157.jpg"
+    },
+    {
+      "id": 707440,
+      "title": "Дурная кровь",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/707440.jpg"
+    },
+    {
+      "id": 674032,
+      "title": "Любовницы",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/674032.jpg"
+    },
+    {
+      "id": 677719,
+      "title": "Демоны Да Винчи",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/677719.jpg"
+    },
+    {
+      "id": 894030,
+      "title": "У вас будет ребёнок",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/894030.jpg"
+    },
+    {
+      "id": 796030,
+      "title": "Кандис Ренуар",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/796030.jpg"
+    },
+    {
+      "id": 695925,
+      "title": "Горюнов",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 6.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/695925.jpg"
+    },
+    {
+      "id": 715171,
+      "title": "Дом с лилиями",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/715171.jpg"
+    },
+    {
+      "id": 807470,
+      "title": "Золотая пора",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/807470.jpg"
+    },
+    {
+      "id": 732571,
+      "title": "Ангел или демон",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 5.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/732571.jpg"
+    },
+    {
+      "id": 708666,
+      "title": "Ночные ласточки",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/708666.jpg"
+    },
+    {
+      "id": 717293,
+      "title": "Коварные горничные",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/717293.jpg"
+    },
+    {
+      "id": 794475,
+      "title": "Розыск",
+      "type": "tv",
+      "year": 2013,
+      "genre": "детектив",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/794475.jpg"
+    },
+    {
+      "id": 667871,
+      "title": "Рэй Донован",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/667871.jpg"
+    },
+    {
+      "id": 794497,
+      "title": "Розыск 2",
+      "type": "tv",
+      "year": 2013,
+      "genre": "детектив",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/794497.jpg"
+    },
+    {
+      "id": 756743,
+      "title": "Черные кошки",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/756743.jpg"
+    },
+    {
+      "id": 772832,
+      "title": "Городские шпионы",
+      "type": "tv",
+      "year": 2013,
+      "genre": "детектив",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/772832.jpg"
+    },
+    {
+      "id": 759269,
+      "title": "1943",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/759269.jpg"
+    },
+    {
+      "id": 721079,
+      "title": "Красавчик по соседству",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/721079.jpg"
+    },
+    {
+      "id": 779980,
+      "title": "Парфюмерша",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/779980.jpg"
+    },
+    {
+      "id": 731958,
+      "title": "Разведчицы",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/731958.jpg"
+    },
+    {
+      "id": 647422,
+      "title": "Вершина озера",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/647422.jpg"
+    },
+    {
+      "id": 782229,
+      "title": "Хороший доктор",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/782229.jpg"
+    },
+    {
+      "id": 843233,
+      "title": "Лестница в небеса",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 5.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/843233.jpg"
+    },
+    {
+      "id": 817942,
+      "title": "Два лица Стамбула",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/817942.jpg"
+    },
+    {
+      "id": 731962,
+      "title": "Утопия",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.6,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/731962.jpg"
+    },
+    {
+      "id": 885584,
+      "title": "Гравити Фолз: Короткие истории",
+      "type": "tv",
+      "year": 2013,
+      "genre": "детектив",
+      "rating": 8.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/885584.jpg"
+    },
+    {
+      "id": 630101,
+      "title": "Последователи",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/630101.jpg"
+    },
+    {
+      "id": 760019,
+      "title": "Повелитель тьмы на подработке!",
+      "type": "tv",
+      "year": 2013,
+      "genre": "фэнтези",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/760019.jpg"
+    },
+    {
+      "id": 795852,
+      "title": "Станица",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/795852.jpg"
+    },
+    {
+      "id": 807626,
+      "title": "Дьявольские возлюбленные",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 5.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/807626.jpg"
+    },
+    {
+      "id": 732373,
+      "title": "Воскрешение",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 6.9,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/732373.jpg"
+    },
+    {
+      "id": 698086,
+      "title": "Дракула",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.1,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/698086.jpg"
+    },
+    {
+      "id": 656559,
+      "title": "Американцы",
+      "type": "tv",
+      "year": 2013,
+      "genre": "триллер",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/656559.jpg"
+    },
+    {
+      "id": 802911,
+      "title": "Stand Up",
+      "type": "tv",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 7.8,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/802911.jpg"
+    },
+    {
+      "id": 656826,
+      "title": "Мастера секса",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 7.5,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/656826.jpg"
+    },
+    {
+      "id": 820505,
+      "title": "Две зимы и три лета",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/820505.jpg"
+    },
+    {
+      "id": 818448,
+      "title": "Три мушкетера",
+      "type": "tv",
+      "year": 2013,
+      "genre": "приключения",
+      "rating": 7.3,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/818448.jpg"
+    },
+    {
+      "id": 762230,
+      "title": "Как выйти замуж за миллионера 2",
+      "type": "tv",
+      "year": 2013,
+      "genre": "мелодрама",
+      "rating": 7.4,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/762230.jpg"
+    },
+    {
+      "id": 789249,
+      "title": "Убить или быть убитым",
+      "type": "tv",
+      "year": 2013,
+      "genre": "фантастика",
+      "rating": 7.7,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/789249.jpg"
+    },
+    {
+      "id": 735001,
+      "title": "Два отца и два сына",
+      "type": "tv",
+      "year": 2013,
+      "genre": "комедия",
+      "rating": 6.2,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/735001.jpg"
+    },
+    {
+      "id": 732519,
+      "title": "Мой безумный дневник",
+      "type": "tv",
+      "year": 2013,
+      "genre": "драма",
+      "rating": 8.0,
+      "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/732519.jpg"
     }
   ],
-  "expansionCursor": 24
+  "expansionCursor": 28
 }
